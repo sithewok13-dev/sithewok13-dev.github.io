@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:57:36Z",
+ "updated": "2026-11-30T07:53:06Z",
  "apps": [
   {
    "id": "raze",
@@ -57,10 +57,10 @@
    "bundle": "com.sithewok.darkforces",
    "private": false,
    "status": "ok",
-   "build": 32,
-   "date": "2026-11-29",
-   "built": "2026-11-29T22:56:14Z",
-   "size": 17444708,
+   "build": 35,
+   "date": "2026-11-30",
+   "built": "2026-11-30T04:27:22Z",
+   "size": 17452531,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/TheForceEngine/releases/download/ios-latest/DarkForces-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/TheForceEngine/releases/tag/ios-latest"
@@ -105,10 +105,10 @@
    "bundle": "com.sithewok.xash3d",
    "private": false,
    "status": "ok",
-   "build": 96,
-   "date": "2026-11-17",
-   "built": "2026-11-17T03:09:40Z",
-   "size": 12592854,
+   "build": 97,
+   "date": "2026-11-30",
+   "built": "2026-11-30T03:42:54Z",
+   "size": 12599740,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/tag/ios-latest"
