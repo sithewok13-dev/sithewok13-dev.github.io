@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:53:06Z",
+ "updated": "2026-12-09T05:22:07Z",
  "apps": [
   {
    "id": "raze",
@@ -57,10 +57,10 @@
    "bundle": "com.sithewok.darkforces",
    "private": false,
    "status": "ok",
-   "build": 35,
-   "date": "2026-11-30",
-   "built": "2026-11-30T04:27:22Z",
-   "size": 17452531,
+   "build": 37,
+   "date": "2026-12-09",
+   "built": "2026-12-09T04:22:51Z",
+   "size": 17452694,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/TheForceEngine/releases/download/ios-latest/DarkForces-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/TheForceEngine/releases/tag/ios-latest"
