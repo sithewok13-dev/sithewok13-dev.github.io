@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- Made by tools/make_game_pages.py from games.json: edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Wars: Dark Forces on iPhone and iPad: The Force Engine for iOS (unofficial)</title>
+<meta name="description" content="Play Star Wars: Dark Forces on iPhone and iPad, the Remaster with its HD graphics or the 1995 original, with touch controls made for it: an unofficial port of The Force Engine. Bring your own game files.">
+<meta name="keywords" content="Dark Forces iPhone, Dark Forces iOS, Dark Forces Remaster iPhone, The Force Engine iOS, Star Wars Dark Forces iPad">
+<link rel="canonical" href="https://sithewok13-dev.github.io/dark-forces/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sithewok's Game Ports">
+<meta property="og:title" content="Star Wars: Dark Forces for iPhone and iPad">
+<meta property="og:description" content="Play Star Wars: Dark Forces on iPhone and iPad, the Remaster with its HD graphics or the 1995 original, with touch controls made for it: an unofficial port of The Force Engine. Bring your own game files.">
+<meta property="og:url" content="https://sithewok13-dev.github.io/dark-forces/">
+<meta property="og:image" content="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Star Wars: Dark Forces for iPhone and iPad">
+<meta name="twitter:description" content="Play Star Wars: Dark Forces on iPhone and iPad, the Remaster with its HD graphics or the 1995 original, with touch controls made for it: an unofficial port of The Force Engine. Bring your own game files.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg">
+<link rel="icon" href="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/ios/Assets.xcassets/AppIcon.appiconset/Icon-1024.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/ios/Assets.xcassets/AppIcon.appiconset/Icon-1024.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Star Wars: Dark Forces for iPhone and iPad", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Play Star Wars: Dark Forces on iPhone and iPad, the Remaster with its HD graphics or the 1995 original, with touch controls made for it: an unofficial port of The Force Engine. Bring your own game files.", "url": "https://sithewok13-dev.github.io/dark-forces/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "screenshot": ["https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg", "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg", "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/executor-firefight.jpg", "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/jabba-mortar.jpg"]}</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f5f66; --accent: #8e3aa8; --on-accent: #ffffff; --line: #d9d9de; --code: #f2f2f5; --card: #f6f6f8; --note: #fff6dc; --note-line: #e8d38f; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  }
+  :root[data-theme="dark"] { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { font-size: 0.9em; margin-bottom: 12px; }
+  h1 { font-size: 1.6em; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.15em; margin: 28px 0 8px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  .hero { width: 100%; height: auto; border-radius: 12px; display: block; margin: 16px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  .button { display: inline-block; padding: 12px 18px; border-radius: 12px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; }
+  .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  code { background: var(--code); border-radius: 6px; padding: 2px 5px; font-size: 0.85em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 4px; }
+  li, p { overflow-wrap: break-word; }
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 12px 14px; margin: 20px 0; }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 6px; }
+  .shots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 16px 0; }
+  @media (min-width: 700px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .shots figcaption { color: var(--muted); font-size: 0.8em; margin-top: 3px; }
+  .small { color: var(--muted); font-size: 0.85em; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85em; }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="https://sithewok13-dev.github.io/">Sithewok's Game Ports</a></nav>
+  <h1>Star Wars: Dark Forces for iPhone and iPad</h1>
+  <p class="lead">Star Wars: Dark Forces on iPhone and iPad, the Remaster (with its HD graphics) or the original 1995 game, on The Force Engine, with touch controls made for it.</p>
+  <img class="hero" src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg" alt="Arc Hammer: a Phase 1 Dark Trooper, red eyes lit, raises its blade in a towering grey corridor">
+  <p><b>You need your own copy of Dark Forces or the Dark Forces Remaster (Steam or GOG). No game files are included.</b></p>
+  <h2>Install</h2>
+  <p>Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way.</p>
+  <div class="buttons">
+    <a class="button" id="add-sidestore-button" href="sidestore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FTheForceEngine%2Fios%2Fpackaging%2Fios%2Faltstore-source.json">Add to SideStore</a>
+    <a class="button" id="add-altstore-button" href="altstore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FTheForceEngine%2Fios%2Fpackaging%2Fios%2Faltstore-source.json">Add to AltStore</a>
+  </div>
+  <p class="small">These buttons only work once SideStore or AltStore is on your phone. If a button does nothing, add the source by hand (in the app's Sources, tap +) with this address:<br><code>https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/packaging/ios/altstore-source.json</code></p>
+  <p>Or download the .ipa from the releases page and install it with any sideloading tool (Feather, Sideloadly, a signing service):</p>
+  <div class="buttons">
+    <a class="button secondary" href="https://github.com/sithewok13-dev/TheForceEngine/releases">Releases (download the .ipa)</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/TheForceEngine/blob/ios/docs/ios/RELEASE_NOTES.md">Release notes and full guide</a>
+  </div>
+  <h2>Cool features</h2>
+  <ul>
+    <li><b>The whole game, from the Agent menu to the Arc Hammer,</b> with its music and sound. The Agent menu, the briefings and the game&#x27;s menus work with a tap.</li>
+    <li><b>The Remaster&#x27;s HD graphics:</b> its sharper walls, enemies, weapons and HUD in true colour, switched on and off with <b>HD</b> in the tray. With the original game&#x27;s files you get the classic look.</li>
+    <li><b>Touch controls made for Dark Forces:</b> a stick under your left thumb, drag to look, FIRE with ALT (secondary fire), JUMP, CROUCH and USE round it, and MAP for the automap.</li>
+    <li><b>Buttons for your items,</b> as pictures in the top row: the PDA, the headlamp, IR goggles, gas mask and ice cleats, each shown once you have it. The lamp, IR goggles and gas mask show the battery left in a ring while they&#x27;re on.</li>
+    <li><b>Weapon wheel.</b> Slide from NEXT WPN and pick Kyle&#x27;s Bryar pistol, rifle, repeater, mortar and the rest by their own pictures, with their ammo.</li>
+    <li><b>Quick save and quick load</b> on a short hold.</li>
+    <li><b>60 or 120 frames a second,</b> tilt aiming if you want it, and see-through buttons.</li>
+    <li><b>CAMERA:</b> photos, bursts, group selfies with the enemies around you posing, Action Freeze (stop the action and fly the camera round it, Kyle included) and a cinematic burst, straight to your Photos.</li>
+    <li><b>The cheat</b> (sithewok): god mode, every weapon and item, ammo kept full, fly and walk through walls, with one of Kyle&#x27;s own lines. <b>LEVEL</b> jumps to any mission.</li>
+    <li><b>AUTOPLAY:</b> a self-playing show for screen recordings. Kyle takes on a group of enemies in a level by himself, played like a person would. A double tap starts a new fight; a hold brings back your game.</li>
+  </ul>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg" alt="Dark Forces, Talay: stormtroopers in the white corridors of Tak Base, the repeater gun in Kyle&#x27;s hands" loading="lazy"><figcaption>Dark Forces, Talay: stormtroopers in the white corridors of Tak Base, the repeater gun in Kyle&#x27;s hands</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/executor-firefight.jpg" alt="The Executor: stormtroopers open fire in a lit corridor as Kyle&#x27;s rifle answers" loading="lazy"><figcaption>The Executor: stormtroopers open fire in a lit corridor as Kyle&#x27;s rifle answers</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/jabba-mortar.jpg" alt="Jabba&#x27;s ship: a Gamorrean guard with his axe as mortar shells burst in the wooden hall" loading="lazy"><figcaption>Jabba&#x27;s ship: a Gamorrean guard with his axe as mortar shells burst in the wooden hall</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper-phase2.jpg" alt="Arc Hammer: a Phase 2 Dark Trooper with its assault cannon" loading="lazy"><figcaption>Arc Hammer: a Phase 2 Dark Trooper with its assault cannon</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-officers.jpg" alt="Talay: Imperial commandos and an officer by a window on the purple sky, the rifle in hand" loading="lazy"><figcaption>Talay: Imperial commandos and an officer by a window on the purple sky, the rifle in hand</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/executor-stormtroopers.jpg" alt="The Executor: three stormtroopers in a doorway, rifles raised" loading="lazy"><figcaption>The Executor: three stormtroopers in a doorway, rifles raised</figcaption></figure>
+  </div>
+  <p class="small">All from the same game code running on a computer, with the Remaster&#x27;s files and HD on, so they show the game and its HUD but not the touch buttons. For the pictures, Kyle was placed near the enemies with a test tool.</p>
+  <div class="note"><p><b>Sorry about the bugs.</b> It&#x27;s an unofficial beta: expect bugs, and keep a copy of your saves. Dark Forces has no multiplayer, so there&#x27;s none here. Found a bug? <a href="https://github.com/sithewok13-dev/TheForceEngine/issues">Report it here</a>, not to upstream The Force Engine.</p></div>
+  <h2>Thank you</h2>
+  <p>This port stands on the work of many people. Thank you to:</p>
+  <ul>
+    <li><b><a href="https://github.com/luciusDXL/TheForceEngine">The Force Engine</a></b> by <b>Lucius (luciusDXL)</b>, who reverse-engineered the Jedi Engine and rebuilt Dark Forces so faithfully that a phone can play it. With <b>Jerethk</b> and <b>Karjala</b>, and every contributor and tester in TFE&#x27;s <a href="https://github.com/sithewok13-dev/TheForceEngine/blob/ios/TheForceEngine/Documentation/markdown/Credits.md">credits</a>: Manuel Lauss, Matthew Gilmore, RC2225, Kevin Foley, Craig Yates (the TFE logo), Pawel &quot;Dzierzan&quot; Dzierzanowski (the Adjustable HUD), Secbase Unlimited, Eliotttate, acpushbutton, Azamat H. Hackimov and many more.</li>
+    <li><b>LucasArts</b>, who made Dark Forces in 1995, and <b>Nightdive Studios</b>, whose Dark Forces Remaster this plays with its HD graphics.</li>
+    <li><a href="https://www.libsdl.org/">SDL</a>, Google&#x27;s <a href="https://chromium.googlesource.com/angle/angle">ANGLE</a> (OpenGL ES on Metal), <a href="https://github.com/ocornut/imgui">Dear ImGui</a>, <a href="https://gen.glad.sh/">GLAD</a>, <a href="https://github.com/schellingb/TinySoundFont">TinySoundFont</a>, <a href="https://github.com/nukeykt/Nuked-OPL3">Nuked-OPL3</a> and <a href="https://www.angelcode.com/angelscript/">AngelScript</a>.</li>
+  </ul>
+  <h2>More</h2>
+  <ul>
+    <li><a href="https://github.com/sithewok13-dev/TheForceEngine">Source code on GitHub</a></li>
+    <li><a href="https://github.com/sithewok13-dev/TheForceEngine/issues">Report a bug</a> (here, not to the upstream project)</li>
+  </ul>
+  <footer><p>Based on <a href="https://github.com/luciusDXL/TheForceEngine">The Force Engine</a> by Lucius (luciusDXL). Unofficial fan port, not affiliated with or endorsed by Lucasfilm, Disney, LucasArts, Nightdive Studios or The Force Engine project. Star Wars and Dark Forces are trademarks of their owners.</p></footer>
+</main>
+<script>
+  // #add-sidestore / #add-altstore: open that app's "add source" screen at once
+  (function () {
+    var id = { "#add-sidestore": "add-sidestore-button", "#add-altstore": "add-altstore-button" }[location.hash];
+    if (id) location.href = document.getElementById(id).href;
+  })();
+</script>
+</body>
+</html>
