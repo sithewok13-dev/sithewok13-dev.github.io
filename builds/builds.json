@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:22:07Z",
+ "updated": "2026-12-13T14:23:31Z",
  "apps": [
   {
    "id": "raze",
@@ -265,10 +265,10 @@
    "bundle": "com.sithewok.sh3",
    "private": true,
    "status": "ok",
-   "build": 12,
-   "date": "2026-11-09",
-   "built": "2026-11-09T17:26:26Z",
-   "size": 9336897,
+   "build": 14,
+   "date": "2026-12-13",
+   "built": "2026-12-13T14:08:43Z",
+   "size": 9344044,
    "tag": "app",
    "download": "https://github.com/sithewok13-dev/sh3-ios-build/releases/download/app/SH3.ipa",
    "release": "https://github.com/sithewok13-dev/sh3-ios-build/releases/tag/app"
