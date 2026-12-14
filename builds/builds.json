@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:14:50Z",
+ "updated": "2026-12-14T22:55:35Z",
  "apps": [
   {
    "id": "raze",
@@ -169,10 +169,10 @@
    "bundle": "io.github.sithewok13.keen",
    "private": false,
    "status": "ok",
-   "build": 11,
+   "build": 12,
    "date": "2026-12-14",
-   "built": "2026-12-14T05:10:28Z",
-   "size": 3383916,
+   "built": "2026-12-14T14:46:01Z",
+   "size": 3384679,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/Commander-Genius/releases/download/ios-latest/Keen-ios.ipa",
    "release": "https://github.com/sithewok13-dev/Commander-Genius/releases/tag/ios-latest"
@@ -265,10 +265,10 @@
    "bundle": "com.sithewok.sh3",
    "private": true,
    "status": "ok",
-   "build": 18,
+   "build": 19,
    "date": "2026-12-14",
-   "built": "2026-12-14T05:08:20Z",
-   "size": 9344949,
+   "built": "2026-12-14T05:16:20Z",
+   "size": 9346815,
    "tag": "app",
    "download": "https://github.com/sithewok13-dev/sh3-ios-build/releases/download/app/SH3.ipa",
    "release": "https://github.com/sithewok13-dev/sh3-ios-build/releases/tag/app"
