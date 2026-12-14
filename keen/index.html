@@ -1,0 +1,121 @@
+<!doctype html>
+<!-- Made by tools/make_game_pages.py from games.json: edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commander Keen on iPhone and iPad: Commander Genius for iOS (unofficial)</title>
+<meta name="description" content="Play Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad with touch controls made for them: an unofficial port of Commander Genius, the open-source Keen engine. Bring your own game files.">
+<meta name="keywords" content="Commander Keen iPhone, Commander Keen iOS, Commander Genius iOS, Keen Dreams iPhone, Commander Keen iPad">
+<link rel="canonical" href="https://sithewok13-dev.github.io/keen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sithewok's Game Ports">
+<meta property="og:title" content="Commander Keen for iPhone and iPad">
+<meta property="og:description" content="Play Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad with touch controls made for them: an unofficial port of Commander Genius, the open-source Keen engine. Bring your own game files.">
+<meta property="og:url" content="https://sithewok13-dev.github.io/keen/">
+<meta property="og:image" content="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Commander Keen for iPhone and iPad">
+<meta name="twitter:description" content="Play Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad with touch controls made for them: an unofficial port of Commander Genius, the open-source Keen engine. Bring your own game files.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png">
+<link rel="icon" href="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/vfsroot/cglogo512.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/vfsroot/cglogo512.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Commander Keen for iPhone and iPad", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Play Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad with touch controls made for them: an unofficial port of Commander Genius, the open-source Keen engine. Bring your own game files.", "url": "https://sithewok13-dev.github.io/keen/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "screenshot": ["https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png", "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png", "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen5-omegamatic.png", "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen1-mars.png"]}</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f5f66; --accent: #8e3aa8; --on-accent: #ffffff; --line: #d9d9de; --code: #f2f2f5; --card: #f6f6f8; --note: #fff6dc; --note-line: #e8d38f; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  }
+  :root[data-theme="dark"] { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { font-size: 0.9em; margin-bottom: 12px; }
+  h1 { font-size: 1.6em; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.15em; margin: 28px 0 8px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  .hero { width: 100%; height: auto; border-radius: 12px; display: block; margin: 16px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  .button { display: inline-block; padding: 12px 18px; border-radius: 12px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; }
+  .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  code { background: var(--code); border-radius: 6px; padding: 2px 5px; font-size: 0.85em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 4px; }
+  li, p { overflow-wrap: break-word; }
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 12px 14px; margin: 20px 0; }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 6px; }
+  .shots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 16px 0; }
+  @media (min-width: 700px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .shots figcaption { color: var(--muted); font-size: 0.8em; margin-top: 3px; }
+  .small { color: var(--muted); font-size: 0.85em; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85em; }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="https://sithewok13-dev.github.io/">Sithewok's Game Ports</a></nav>
+  <h1>Commander Keen for iPhone and iPad</h1>
+  <p class="lead">Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad, on Commander Genius, with touch controls made for them.</p>
+  <img class="hero" src="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png" alt="Keen 4, the Shadowlands: Keen on a grassy path under giant gnarled trees, raindrops falling">
+  <p><b>You need the games&#x27; own DOS files: Commander Keen on Steam or GOG has Keen 1 to 5, and the Keen 1 and Keen 4 shareware is free. No game files are included.</b></p>
+  <h2>Install</h2>
+  <p>Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way.</p>
+  <div class="buttons">
+    <a class="button" id="add-sidestore-button" href="sidestore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FCommander-Genius%2Fios%2Fpackaging%2Fios%2Faltstore-source.json">Add to SideStore</a>
+    <a class="button" id="add-altstore-button" href="altstore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FCommander-Genius%2Fios%2Fpackaging%2Fios%2Faltstore-source.json">Add to AltStore</a>
+  </div>
+  <p class="small">These buttons only work once SideStore or AltStore is on your phone. If a button does nothing, add the source by hand (in the app's Sources, tap +) with this address:<br><code>https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/packaging/ios/altstore-source.json</code></p>
+  <p>Or download the .ipa from the releases page and install it with any sideloading tool (Feather, Sideloadly, a signing service):</p>
+  <div class="buttons">
+    <a class="button secondary" href="https://github.com/sithewok13-dev/Commander-Genius/releases">Releases (download the .ipa)</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/Commander-Genius/blob/ios/ios/RELEASE_NOTES.md">Release notes and full guide</a>
+  </div>
+  <h2>Cool features</h2>
+  <ul>
+    <li><b>Seven games in one app:</b> Keen 1 to 3 (Invasion of the Vorticons), Keen 4 and 5 (Goodbye, Galaxy!), Keen 6 (Aliens Ate My Babysitter!) and Keen Dreams, picked from a list.</li>
+    <li><b>Touch controls made for Keen:</b> a stick under your left thumb, JUMP, POGO and FIRE under your right. Keen Dreams gets THROW for flower power.</li>
+    <li><b>STATUS</b> for the status screen and Keen 4 to 6&#x27;s wrist computer.</li>
+    <li><b>SAVE and LOAD:</b> a tap opens the save or load menu; a short hold quick saves or quick loads.</li>
+    <li><b>Keen Dreams v1.93</b> starts (Commander Genius only knew v1.13 before).</li>
+    <li><b>Menus, the game list and the games&#x27; own screens by touch:</b> tap to choose, drag to scroll.</li>
+    <li><b>The cheat</b> (sithewok): every item and invincible, plus walk through walls and endless jumps.</li>
+    <li><b>See-through buttons</b> and an FPS readout in MENU&#x27;s tray.</li>
+  </ul>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png" alt="Keen 6: Keen on a pink ledge in a blue alien base, points floating up from a pickup" loading="lazy"><figcaption>Keen 6: Keen on a pink ledge in a blue alien base, points floating up from a pickup</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen5-omegamatic.png" alt="Keen 5, the Omegamatic: Keen beside a robot arm in a red and purple machine room" loading="lazy"><figcaption>Keen 5, the Omegamatic: Keen beside a robot arm in a red and purple machine room</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen1-mars.png" alt="Keen 1 on Mars: blue crystal blocks, red mushrooms and a one-eyed Yorp" loading="lazy"><figcaption>Keen 1 on Mars: blue crystal blocks, red mushrooms and a one-eyed Yorp</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen2-vorticon-ship.png" alt="Keen 2, on the Vorticon mothership: steel walls, a red girder and a Vorticon guard" loading="lazy"><figcaption>Keen 2, on the Vorticon mothership: steel walls, a red girder and a Vorticon guard</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen-dreams.png" alt="The Keen Dreams title screen: Keen in bed, menaced by a giant potato and a carrot" loading="lazy"><figcaption>The Keen Dreams title screen: Keen in bed, menaced by a giant potato and a carrot</figcaption></figure>
+  </div>
+  <p class="small">All from the same game code running on a computer, so they show the games but not the touch buttons.</p>
+  <div class="note"><p><b>Sorry about the bugs.</b> It&#x27;s an unofficial first release with little testing: expect bugs, and keep a copy of your saves. Commander Genius&#x27;s multiplayer (several Keens on one device) hasn&#x27;t been tested on iPhone. Found a bug? <a href="https://github.com/sithewok13-dev/Commander-Genius/issues">Report it here</a>, not to Commander Genius.</p></div>
+  <h2>Thank you</h2>
+  <p>This port stands on the work of many people. Thank you to:</p>
+  <ul>
+    <li><b><a href="https://gitlab.com/Dringgstein/Commander-Genius">Commander Genius</a></b> by <b>Gerstrong</b> (Gerhard Stein), who has built it since 2008, with Gagster, Zilem, Pelya, Elias Oenal, Pizza2004, Eric Fry and everyone in its credits.</li>
+    <li><b>NY00123</b>, whose <a href="https://github.com/NY00123/refkeen">RefKeen</a> code runs Keen Dreams inside Commander Genius.</li>
+    <li><b>id Software</b> and <b>Softdisk</b>, who made Commander Keen.</li>
+    <li><a href="https://www.libsdl.org/">SDL</a> with SDL_image, SDL_mixer and SDL_ttf.</li>
+  </ul>
+  <h2>More</h2>
+  <ul>
+    <li><a href="https://github.com/sithewok13-dev/Commander-Genius">Source code on GitHub</a></li>
+    <li><a href="https://github.com/sithewok13-dev/Commander-Genius/issues">Report a bug</a> (here, not to the upstream project)</li>
+  </ul>
+  <footer><p>Based on <a href="https://gitlab.com/Dringgstein/Commander-Genius">Commander Genius</a> by Gerstrong. Unofficial fan port, not affiliated with or endorsed by id Software, Bethesda, Softdisk or the Commander Genius project. Commander Keen is a trademark of its owners.</p></footer>
+</main>
+<script>
+  // #add-sidestore / #add-altstore: open that app's "add source" screen at once
+  (function () {
+    var id = { "#add-sidestore": "add-sidestore-button", "#add-altstore": "add-altstore-button" }[location.hash];
+    if (id) location.href = document.getElementById(id).href;
+  })();
+</script>
+</body>
+</html>

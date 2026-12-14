@@ -350,6 +350,82 @@
    "footer": "Based on [ECWolf](https://bitbucket.org/ecwolf/ecwolf). Unofficial fan port, not affiliated with or endorsed by id Software, Bethesda or the ECWolf developers. Wolfenstein is a trademark of ZeniMax."
   },
   {
+   "slug": "keen",
+   "repo": "sithewok13-dev/Commander-Genius",
+   "title": "Commander Keen for iPhone and iPad",
+   "page_title": "Commander Keen on iPhone and iPad: Commander Genius for iOS (unofficial)",
+   "description": "Play Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad with touch controls made for them: an unofficial port of Commander Genius, the open-source Keen engine. Bring your own game files.",
+   "lead": "Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad, on Commander Genius, with touch controls made for them.",
+   "need": "You need the games' own DOS files: Commander Keen on Steam or GOG has Keen 1 to 5, and the Keen 1 and Keen 4 shareware is free. No game files are included.",
+   "source": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/packaging/ios/altstore-source.json",
+   "icon": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/vfsroot/cglogo512.png",
+   "keywords": [
+    "Commander Keen iPhone",
+    "Commander Keen iOS",
+    "Commander Genius iOS",
+    "Keen Dreams iPhone",
+    "Commander Keen iPad"
+   ],
+   "screenshots": [
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png",
+     "alt": "Keen 4, the Shadowlands: Keen on a grassy path under giant gnarled trees, raindrops falling"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png",
+     "alt": "Keen 6: Keen on a pink ledge in a blue alien base, points floating up from a pickup"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen5-omegamatic.png",
+     "alt": "Keen 5, the Omegamatic: Keen beside a robot arm in a red and purple machine room"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen1-mars.png",
+     "alt": "Keen 1 on Mars: blue crystal blocks, red mushrooms and a one-eyed Yorp"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen2-vorticon-ship.png",
+     "alt": "Keen 2, on the Vorticon mothership: steel walls, a red girder and a Vorticon guard"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen-dreams.png",
+     "alt": "The Keen Dreams title screen: Keen in bed, menaced by a giant potato and a carrot"
+    }
+   ],
+   "shots_note": "All from the same game code running on a computer, so they show the games but not the touch buttons.",
+   "features": [
+    "**Seven games in one app:** Keen 1 to 3 (Invasion of the Vorticons), Keen 4 and 5 (Goodbye, Galaxy!), Keen 6 (Aliens Ate My Babysitter!) and Keen Dreams, picked from a list.",
+    "**Touch controls made for Keen:** a stick under your left thumb, JUMP, POGO and FIRE under your right. Keen Dreams gets THROW for flower power.",
+    "**STATUS** for the status screen and Keen 4 to 6's wrist computer.",
+    "**SAVE and LOAD:** a tap opens the save or load menu; a short hold quick saves or quick loads.",
+    "**Keen Dreams v1.93** starts (Commander Genius only knew v1.13 before).",
+    "**Menus, the game list and the games' own screens by touch:** tap to choose, drag to scroll.",
+    "**The cheat** (sithewok): every item and invincible, plus walk through walls and endless jumps.",
+    "**See-through buttons** and an FPS readout in MENU's tray."
+   ],
+   "sorry": [
+    "**Sorry about the bugs.** It's an unofficial first release with little testing: expect bugs, and keep a copy of your saves. Commander Genius's multiplayer (several Keens on one device) hasn't been tested on iPhone. Found a bug? [Report it here](https://github.com/sithewok13-dev/Commander-Genius/issues), not to Commander Genius."
+   ],
+   "thanks": [
+    "**[Commander Genius](https://gitlab.com/Dringgstein/Commander-Genius)** by **Gerstrong** (Gerhard Stein), who has built it since 2008, with Gagster, Zilem, Pelya, Elias Oenal, Pizza2004, Eric Fry and everyone in its credits.",
+    "**NY00123**, whose [RefKeen](https://github.com/NY00123/refkeen) code runs Keen Dreams inside Commander Genius.",
+    "**id Software** and **Softdisk**, who made Commander Keen.",
+    "[SDL](https://www.libsdl.org/) with SDL_image, SDL_mixer and SDL_ttf."
+   ],
+   "thanks_lead": "This port stands on the work of many people. Thank you to:",
+   "buttons": [
+    {
+     "text": "Releases (download the .ipa)",
+     "url": "https://github.com/sithewok13-dev/Commander-Genius/releases"
+    },
+    {
+     "text": "Release notes and full guide",
+     "url": "https://github.com/sithewok13-dev/Commander-Genius/blob/ios/ios/RELEASE_NOTES.md"
+    }
+   ],
+   "footer": "Based on [Commander Genius](https://gitlab.com/Dringgstein/Commander-Genius) by Gerstrong. Unofficial fan port, not affiliated with or endorsed by id Software, Bethesda, Softdisk or the Commander Genius project. Commander Keen is a trademark of its owners."
+  },
+  {
    "slug": "doom",
    "repo": "sithewok13-dev/UZDoom",
    "title": "DOOM and DOOM II for iPhone and iPad",
