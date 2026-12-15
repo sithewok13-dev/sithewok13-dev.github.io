@@ -695,6 +695,26 @@
    ],
    "screenshots": [
     {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/restroom-mirror-james.jpg",
+     "alt": "James, seen from behind, stands at a grimy mirror in a filthy, tiled public restroom, his tired face reflected."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/cutscene-lake-overlook.jpg",
+     "alt": "James steps out of the shabby restroom building onto the overlook, a grey lake and misty wooded hills behind him."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/parking-lot-trail-sign.jpg",
+     "alt": "James walks along a low stone wall at the end of the parking lot, past a purple road sign, tall pines and the lake beyond."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/restroom-wide-view.jpg",
+     "alt": "A low view down the dirty restroom past a row of stained urinals, James walking toward the doorway at the far end."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/forest-trail-fog-trees.jpg",
+     "alt": "James walks up a dirt trail between tall pines that fade into thick grey fog."
+    },
+    {
      "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/touch-controls.jpg",
      "alt": "The Silent Hill 2 port's touch controls and settings tray, on a plain background"
     }
@@ -730,7 +750,8 @@
      "primary": true
     }
    ],
-   "footer": "Silent Hill is a trademark of Konami. Not affiliated with or endorsed by Konami."
+   "footer": "Silent Hill is a trademark of Konami. Not affiliated with or endorsed by Konami.",
+   "shots_note": "Real frames from the port running the PC game's files on a computer, all from the opening of the game, so they show the game without the touch buttons. The last picture is the touch controls."
   },
   {
    "slug": "silent-hill-3",
@@ -746,6 +767,26 @@
     "SH3 iPhone"
    ],
    "screenshots": [
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/park-entrance-heather-robbie.jpg",
+     "alt": "Heather walks through a dark, foggy amusement park at night, a bloodied pink rabbit mascot slumped on a bench behind her, the Lakeside Amusement Park sign glowing above."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/cutscene-heather-flashlight-closeup.jpg",
+     "alt": "Close-up of Heather looking around uneasily, her chest flashlight glaring, the park's neon sign blurred behind her."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/park-bench-wide-view.jpg",
+     "alt": "A wider view of the night-time amusement park entrance: lamp posts in the fog, the rabbit mascot on its bench, Heather standing nearby."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/cutscene-heather-robbie-bench.jpg",
+     "alt": "Heather stands in the dark next to the rabbit mascot on a bench, a blurred bloodied rabbit head in the foreground."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/cutscene-heather-knife.jpg",
+     "alt": "Looking down at Heather as she holds a small knife over the park's metal walkway."
+    },
     {
      "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/touch-controls.jpg",
      "alt": "The Silent Hill 3 port's touch controls and settings tray, on a plain background"
@@ -786,7 +827,8 @@
      "primary": true
     }
    ],
-   "footer": "Silent Hill is a trademark of Konami. Not affiliated with or endorsed by Konami."
+   "footer": "Silent Hill is a trademark of Konami. Not affiliated with or endorsed by Konami.",
+   "shots_note": "Real frames from the port running the PC game's files on a computer, all from the opening of the game, so they show the game without the touch buttons. The last picture is the touch controls."
   }
  ]
 }
