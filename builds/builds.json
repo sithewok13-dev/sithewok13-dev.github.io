@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:45:32Z",
+ "updated": "2026-12-17T18:41:36Z",
  "apps": [
   {
    "id": "raze",
@@ -201,10 +201,10 @@
    "bundle": "com.sithewok.doom3",
    "private": false,
    "status": "ok",
-   "build": 49,
-   "date": "2026-12-16",
-   "built": "2026-12-16T02:43:17Z",
-   "size": 10588820,
+   "build": 51,
+   "date": "2026-12-17",
+   "built": "2026-12-17T15:38:52Z",
+   "size": 10593939,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/doom3-ios/releases/tag/ios-latest"
