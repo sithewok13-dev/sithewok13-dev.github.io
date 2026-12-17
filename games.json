@@ -716,7 +716,7 @@
     },
     {
      "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/touch-controls.jpg",
-     "alt": "The Silent Hill 2 port's touch controls and settings tray, on a plain background"
+     "alt": "The Silent Hill 2 port's touch controls and settings tray, over a real frame of the game"
     }
    ],
    "features": [
@@ -751,7 +751,7 @@
     }
    ],
    "footer": "Silent Hill is a trademark of Konami. Not affiliated with or endorsed by Konami.",
-   "shots_note": "Real frames from the port running the PC game's files on a computer, all from the opening of the game, so they show the game without the touch buttons. The last picture is the touch controls."
+   "shots_note": "Real frames from the port running the PC game's files on a computer, all from the opening of the game, so they show the game without the touch buttons. The last picture has the touch controls laid over a real frame."
   },
   {
    "slug": "silent-hill-3",
@@ -789,7 +789,7 @@
     },
     {
      "url": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/touch-controls.jpg",
-     "alt": "The Silent Hill 3 port's touch controls and settings tray, on a plain background"
+     "alt": "The Silent Hill 3 port's touch controls and settings tray, over a real frame of the game"
     }
    ],
    "features": [
@@ -828,7 +828,7 @@
     }
    ],
    "footer": "Silent Hill is a trademark of Konami. Not affiliated with or endorsed by Konami.",
-   "shots_note": "Real frames from the port running the PC game's files on a computer, all from the opening of the game, so they show the game without the touch buttons. The last picture is the touch controls."
+   "shots_note": "Real frames from the port running the PC game's files on a computer, all from the opening of the game, so they show the game without the touch buttons. The last picture has the touch controls laid over a real frame."
   },
   {
    "slug": "ut2004",
