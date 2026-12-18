@@ -279,15 +279,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 51",
-     "date": "2026-12-17T15:38:52Z",
-     "size": 10593939,
+     "version": "build 55",
+     "date": "2026-12-18T01:11:18Z",
+     "size": 10595316,
      "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 51",
-   "versionDate": "2026-12-17T15:38:52Z",
-   "size": 10593939,
+   "version": "build 55",
+   "versionDate": "2026-12-18T01:11:18Z",
+   "size": 10595316,
    "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa",
    "appPermissions": {}
   },
