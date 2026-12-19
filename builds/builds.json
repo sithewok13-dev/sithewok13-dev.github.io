@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:02:28Z",
+ "updated": "2026-12-19T17:41:40Z",
  "apps": [
   {
    "id": "raze",
@@ -9,10 +9,10 @@
    "bundle": "io.github.sithewok13.raze",
    "private": false,
    "status": "ok",
-   "build": 124,
-   "date": "2026-11-17",
-   "built": "2026-11-17T03:24:04Z",
-   "size": 21474480,
+   "build": 127,
+   "date": "2026-12-19",
+   "built": "2026-12-19T13:37:12Z",
+   "size": 23566504,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa",
    "release": "https://github.com/sithewok13-dev/Raze-iOS-/releases/tag/ios-latest"
@@ -105,10 +105,10 @@
    "bundle": "com.sithewok.xash3d",
    "private": false,
    "status": "ok",
-   "build": 106,
+   "build": 108,
    "date": "2026-12-19",
-   "built": "2026-12-19T05:22:01Z",
-   "size": 16005334,
+   "built": "2026-12-19T14:15:25Z",
+   "size": 16005950,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/tag/ios-latest"
@@ -297,10 +297,10 @@
    "bundle": "io.github.sithewok13.sote",
    "private": false,
    "status": "ok",
-   "build": 46,
-   "date": "2026-11-09",
-   "built": "2026-11-09T16:57:59Z",
-   "size": 3995121,
+   "build": 49,
+   "date": "2026-12-19",
+   "built": "2026-12-19T15:27:13Z",
+   "size": 3996623,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa",
    "release": "https://github.com/sithewok13-dev/sote-ios/releases/tag/ios-latest"
