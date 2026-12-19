@@ -523,7 +523,7 @@
    "lead": "Half-Life, Opposing Force, Blue Shift and Counter-Strike 1.6 in one iPhone app, on the Xash3D FWGS engine, with touch controls.",
    "need": "You need your own copy of Half-Life from Steam. No game files are included.",
    "source": "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/scripts/ios/altstore-source.json",
-   "icon": "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/game_launch/icon-xash-material.png",
+   "icon": "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/engine/platform/ios/icons/1-gman.png",
    "keywords": [
     "Half-Life iPhone",
     "Half-Life iOS",
