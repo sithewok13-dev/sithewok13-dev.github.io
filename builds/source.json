@@ -37,15 +37,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 147",
-     "date": "2026-12-18T21:48:37Z",
-     "size": 5521604,
+     "version": "build 155",
+     "date": "2026-12-19T04:31:12Z",
+     "size": 8315222,
      "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 147",
-   "versionDate": "2026-12-18T21:48:37Z",
-   "size": 5521604,
+   "version": "build 155",
+   "versionDate": "2026-12-19T04:31:12Z",
+   "size": 8315222,
    "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -59,15 +59,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 147",
-     "date": "2026-12-18T21:48:37Z",
-     "size": 5508338,
+     "version": "build 155",
+     "date": "2026-12-19T04:31:12Z",
+     "size": 6148585,
      "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 147",
-   "versionDate": "2026-12-18T21:48:37Z",
-   "size": 5508338,
+   "version": "build 155",
+   "versionDate": "2026-12-19T04:31:12Z",
+   "size": 6148585,
    "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -147,15 +147,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 97",
-     "date": "2026-11-30T03:42:54Z",
-     "size": 12599740,
+     "version": "build 106",
+     "date": "2026-12-19T05:22:01Z",
+     "size": 16005334,
      "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 97",
-   "versionDate": "2026-11-30T03:42:54Z",
-   "size": 12599740,
+   "version": "build 106",
+   "versionDate": "2026-12-19T05:22:01Z",
+   "size": 16005334,
    "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -279,15 +279,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 55",
-     "date": "2026-12-18T01:11:18Z",
-     "size": 10595316,
+     "version": "build 70",
+     "date": "2026-12-19T05:18:51Z",
+     "size": 10741525,
      "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 55",
-   "versionDate": "2026-12-18T01:11:18Z",
-   "size": 10595316,
+   "version": "build 70",
+   "versionDate": "2026-12-19T05:18:51Z",
+   "size": 10741525,
    "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa",
    "appPermissions": {}
   },
