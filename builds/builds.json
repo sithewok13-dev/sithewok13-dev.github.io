@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:30:34Z",
+ "updated": "2026-12-20T02:20:38Z",
  "apps": [
   {
    "id": "raze",
@@ -25,10 +25,10 @@
    "bundle": "org.openjkdf2.openjkdf2",
    "private": false,
    "status": "ok",
-   "build": 166,
-   "date": "2026-12-19",
-   "built": "2026-12-19T21:57:59Z",
-   "size": 8360880,
+   "build": 168,
+   "date": "2026-12-20",
+   "built": "2026-12-20T01:57:10Z",
+   "size": 8360912,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/tag/ios-latest"
@@ -41,10 +41,10 @@
    "bundle": "org.openjkdf2.openjkdf2.mots",
    "private": false,
    "status": "ok",
-   "build": 166,
-   "date": "2026-12-19",
-   "built": "2026-12-19T21:57:59Z",
-   "size": 6194246,
+   "build": 168,
+   "date": "2026-12-20",
+   "built": "2026-12-20T01:57:10Z",
+   "size": 6194273,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/tag/ios-latest"
