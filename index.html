@@ -229,25 +229,33 @@ function card(g) {
     return c;
   }
 
+  // The newest build is what people get: ios-latest (rebuilt on every push,
+  // the repo's Latest release) unless a numbered release is newer.
+  function buildOf(r) {
+    const m = /^Build (\d+)/.exec(r.body || "");
+    return m ? "build " + m[1] : null;
+  }
+  function when(r) {
+    const t = (r.assets || []).map(x => x.updated_at).concat([r.published_at]).sort();
+    return t[t.length - 1];
+  }
   function fill(list) {
     const real = list.filter(r => !r.draft && !TEST_TAGS.includes(r.tag_name))
       .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-    const test = list.find(r => TEST_TAGS.includes(r.tag_name));
+    const test = list.find(r => TEST_TAGS.includes(r.tag_name) && !r.draft);
     status.replaceChildren();
-    if (real.length) {
-      const r = real[0];
-      const line = el("p", { className: "release" }, "Latest release: ", el("strong", { textContent: r.tag_name }));
-      if (r.prerelease) line.append(el("span", { className: "tag", textContent: "BETA" }));
-      status.append(line, el("p", { className: "sub", textContent: "Released " + niceDate(r.published_at) }));
+    let r = real[0], name = r && r.tag_name;
+    const num = x => +((/^Build (\d+)/.exec(x.body || "") || [])[1] || 0);
+    const newer = r && num(test || {}) && num(r) ? num(test) > num(r) : r && new Date(when(test || r)) >= new Date(when(r));
+    if (test && (!r || newer)) { r = test; name = buildOf(test) || "newest build"; }
+    if (r) {
+      const line = el("p", { className: "release" }, "Newest version: ", el("strong", { textContent: name }));
+      status.append(line, el("p", { className: "sub", textContent: "Updated " + niceDate(when(r)) }));
       buttons.append(button("Download", r.html_url));
-    } else if (test) {
-      status.append(el("p", { className: "release" }, el("strong", { textContent: "Test builds only" })),
-        el("p", { className: "sub", textContent: "No numbered release yet. The test build changes often and may have bugs." }));
-      buttons.append(button("Download test build", test.html_url));
     } else {
       status.append(el("p", { className: "sub", textContent: "No release yet." }));
     }
-    finish(real.length && test ? test.html_url : null);
+    finish(null);
   }
 
   function finish(testUrl) {
