@@ -1,0 +1,110 @@
+<!doctype html>
+<!-- Made by tools/make_game_pages.py from games.json: edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conker&#x27;s Bad Fur Day on iPhone and iPad: unofficial iOS port</title>
+<meta name="description" content="Conker&#x27;s Bad Fur Day (N64) on iPhone and iPad, running natively with touch controls: an unofficial port of Sean Ciaschi&#x27;s CBFD-Recompiled. Bring your own ROM.">
+<meta name="keywords" content="Conker iPhone, Conker iOS, Conker&#x27;s Bad Fur Day iPhone, Conker&#x27;s Bad Fur Day iOS, CBFD-Recompiled iOS, N64Recomp iPhone">
+<link rel="canonical" href="https://sithewok13-dev.github.io/conker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sithewok's Game Ports">
+<meta property="og:title" content="Conker&#x27;s Bad Fur Day for iPhone and iPad">
+<meta property="og:description" content="Conker&#x27;s Bad Fur Day (N64) on iPhone and iPad, running natively with touch controls: an unofficial port of Sean Ciaschi&#x27;s CBFD-Recompiled. Bring your own ROM.">
+<meta property="og:url" content="https://sithewok13-dev.github.io/conker/">
+<meta property="og:image" content="https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/docs/icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Conker&#x27;s Bad Fur Day for iPhone and iPad">
+<meta name="twitter:description" content="Conker&#x27;s Bad Fur Day (N64) on iPhone and iPad, running natively with touch controls: an unofficial port of Sean Ciaschi&#x27;s CBFD-Recompiled. Bring your own ROM.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/docs/icon.png">
+<link rel="icon" href="https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/docs/icon.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/docs/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Conker's Bad Fur Day for iPhone and iPad", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Conker's Bad Fur Day (N64) on iPhone and iPad, running natively with touch controls: an unofficial port of Sean Ciaschi's CBFD-Recompiled. Bring your own ROM.", "url": "https://sithewok13-dev.github.io/conker/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f5f66; --accent: #8e3aa8; --on-accent: #ffffff; --line: #d9d9de; --code: #f2f2f5; --card: #f6f6f8; --note: #fff6dc; --note-line: #e8d38f; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  }
+  :root[data-theme="dark"] { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { font-size: 0.9em; margin-bottom: 12px; }
+  h1 { font-size: 1.6em; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.15em; margin: 28px 0 8px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  .hero { width: 100%; height: auto; border-radius: 12px; display: block; margin: 16px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  .button { display: inline-block; padding: 12px 18px; border-radius: 12px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; }
+  .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  code { background: var(--code); border-radius: 6px; padding: 2px 5px; font-size: 0.85em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 4px; }
+  li, p { overflow-wrap: break-word; }
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 12px 14px; margin: 20px 0; }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 6px; }
+  .shots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 16px 0; }
+  @media (min-width: 700px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .shots figcaption { color: var(--muted); font-size: 0.8em; margin-top: 3px; }
+  .small { color: var(--muted); font-size: 0.85em; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85em; }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="https://sithewok13-dev.github.io/">Sithewok's Game Ports</a></nav>
+  <h1>Conker&#x27;s Bad Fur Day for iPhone and iPad</h1>
+  <p class="lead">Conker&#x27;s Bad Fur Day on iPhone and iPad, running natively (no emulator): the N64 game&#x27;s own code recompiled for iPhone, drawn with Metal, with touch controls made for it.</p>
+  <p><b>You need your own Conker&#x27;s Bad Fur Day ROM (USA) and an iPhone or iPad with iOS 16 or later. No ROM or game data is included: the app holds the game&#x27;s code recompiled for iPhone, as CBFD-Recompiled&#x27;s own PC release does, and reads everything else from your ROM.</b></p>
+  <h2>Install</h2>
+  <p>Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way. Then copy your own ROM (USA) into Files &gt; On My iPhone &gt; Conker (a .z64, .v64 or .n64 under any name, or a .zip with the ROM inside) and open Conker.</p>
+  <div class="buttons">
+    <a class="button" id="add-sidestore-button" href="sidestore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2Fconker-port%2Fmain%2Fpackaging%2Fios%2Faltstore-source.json">Add to SideStore</a>
+    <a class="button" id="add-altstore-button" href="altstore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2Fconker-port%2Fmain%2Fpackaging%2Fios%2Faltstore-source.json">Add to AltStore</a>
+  </div>
+  <p class="small">These buttons only work once SideStore or AltStore is on your phone. If a button does nothing, add the source by hand (in the app's Sources, tap +) with this address:<br><code>https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/packaging/ios/altstore-source.json</code></p>
+  <p>Or download the .ipa from the releases page and install it with any sideloading tool (Feather, Sideloadly, a signing service):</p>
+  <div class="buttons">
+    <a class="button" href="https://github.com/sithewok13-dev/conker-port/releases/latest">Releases (download the .ipa)</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/conker-port#readme">Full guide</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/conker-builder">Or build your own</a>
+  </div>
+  <h2>Cool features</h2>
+  <ul>
+    <li><b>Native, not emulated:</b> the N64 game&#x27;s own code turned into iPhone code, drawn with RT64 on Metal.</li>
+    <li><b>Touch controls made for the game:</b> a stick appears under your left thumb, drag anywhere else to look (or use a right stick), and A, B, Z, L, R and the C buttons where your thumbs are. Gyro aiming if you like it.</li>
+    <li><b>60 or 120 frames a second</b> (120 on a ProMotion screen): smoother, not faster.</li>
+    <li><b>The intro is skipped</b>, and a tap skips a cutscene.</li>
+    <li><b>CBFD-Recompiled&#x27;s own menus and settings</b>, by touch.</li>
+    <li><b>Controllers:</b> a game controller works too.</li>
+  </ul>
+  <div class="note"><p>This is an unofficial fan project and the iPhone version is new, so please expect bugs. Sorry about that. If something goes wrong, please <a href="https://github.com/sithewok13-dev/conker-port/issues">open an issue</a> and say what you were doing.</p></div>
+  <h2>Thank you</h2>
+  <p>Thank you to:</p>
+  <ul>
+    <li><b>Sean Ciaschi</b> and the contributors of <b><a href="https://github.com/sciaschi/CBFD-Recompiled">CBFD-Recompiled</a></b>, the PC port of Conker&#x27;s Bad Fur Day (MIT), built on the <a href="https://github.com/mkst/conker">mkst/conker</a> decompilation. Its game code, menus and settings are what this app runs. Thank you!</li>
+    <li>The <b><a href="https://github.com/N64Recomp/N64Recomp">N64Recomp</a></b> and <b><a href="https://github.com/N64Recomp/N64ModernRuntime">N64ModernRuntime</a></b> projects, which turn the N64 game into native code.</li>
+    <li>The <b><a href="https://github.com/rt64/rt64">RT64</a></b> renderer, and <a href="https://www.libsdl.org">SDL</a>.</li>
+    <li><b>Rare</b>, for the game.</li>
+  </ul>
+  <h2>More</h2>
+  <ul>
+    <li><a href="https://github.com/sithewok13-dev/conker-port">Source code on GitHub</a></li>
+    <li><a href="https://github.com/sithewok13-dev/conker-port/issues">Report a bug</a> (here, not to the upstream project)</li>
+  </ul>
+  <footer><p>Conker&#x27;s Bad Fur Day is © Rare Ltd. Unofficial fan port, not affiliated with or endorsed by Rare, Microsoft or Nintendo. Built on Sean Ciaschi&#x27;s <a href="https://github.com/sciaschi/CBFD-Recompiled">CBFD-Recompiled</a>.</p></footer>
+</main>
+<script>
+  // #add-sidestore / #add-altstore: open that app's "add source" screen at once
+  (function () {
+    var id = { "#add-sidestore": "add-sidestore-button", "#add-altstore": "add-altstore-button" }[location.hash];
+    if (id) location.href = document.getElementById(id).href;
+  })();
+</script>
+</body>
+</html>

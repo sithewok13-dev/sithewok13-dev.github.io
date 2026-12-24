@@ -1104,6 +1104,62 @@
    ],
    "footer": "Star Wars is a trademark of Lucasfilm. Unofficial fan port, not affiliated with or endorsed by Lucasfilm, Disney, LucasArts or Nintendo. Built on GTTeancum's [SotE-Recomp](https://github.com/GTTeancum/SotE-Recomp).",
    "shots_note": ""
+  },
+  {
+   "slug": "conker",
+   "repo": "sithewok13-dev/conker-port",
+   "title": "Conker's Bad Fur Day for iPhone and iPad",
+   "page_title": "Conker's Bad Fur Day on iPhone and iPad: unofficial iOS port",
+   "description": "Conker's Bad Fur Day (N64) on iPhone and iPad, running natively with touch controls: an unofficial port of Sean Ciaschi's CBFD-Recompiled. Bring your own ROM.",
+   "lead": "Conker's Bad Fur Day on iPhone and iPad, running natively (no emulator): the N64 game's own code recompiled for iPhone, drawn with Metal, with touch controls made for it.",
+   "need": "You need your own Conker's Bad Fur Day ROM (USA) and an iPhone or iPad with iOS 16 or later. No ROM or game data is included: the app holds the game's code recompiled for iPhone, as CBFD-Recompiled's own PC release does, and reads everything else from your ROM.",
+   "source": "https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/packaging/ios/altstore-source.json",
+   "icon": "https://raw.githubusercontent.com/sithewok13-dev/conker-port/main/docs/icon.png",
+   "keywords": [
+    "Conker iPhone",
+    "Conker iOS",
+    "Conker's Bad Fur Day iPhone",
+    "Conker's Bad Fur Day iOS",
+    "CBFD-Recompiled iOS",
+    "N64Recomp iPhone"
+   ],
+   "screenshots": [],
+   "install_lead": "Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way. Then copy your own ROM (USA) into Files > On My iPhone > Conker (a .z64, .v64 or .n64 under any name, or a .zip with the ROM inside) and open Conker.",
+   "buttons": [
+    {
+     "text": "Releases (download the .ipa)",
+     "url": "https://github.com/sithewok13-dev/conker-port/releases/latest",
+     "primary": true
+    },
+    {
+     "text": "Full guide",
+     "url": "https://github.com/sithewok13-dev/conker-port#readme"
+    },
+    {
+     "text": "Or build your own",
+     "url": "https://github.com/sithewok13-dev/conker-builder"
+    }
+   ],
+   "features": [
+    "**Native, not emulated:** the N64 game's own code turned into iPhone code, drawn with RT64 on Metal.",
+    "**Touch controls made for the game:** a stick appears under your left thumb, drag anywhere else to look (or use a right stick), and A, B, Z, L, R and the C buttons where your thumbs are. Gyro aiming if you like it.",
+    "**60 or 120 frames a second** (120 on a ProMotion screen): smoother, not faster.",
+    "**The intro is skipped**, and a tap skips a cutscene.",
+    "**CBFD-Recompiled's own menus and settings**, by touch.",
+    "**Controllers:** a game controller works too."
+   ],
+   "sorry": [
+    "This is an unofficial fan project and the iPhone version is new, so please expect bugs. Sorry about that. If something goes wrong, please [open an issue](https://github.com/sithewok13-dev/conker-port/issues) and say what you were doing."
+   ],
+   "thanks_lead": "Thank you to:",
+   "thanks": [
+    "**Sean Ciaschi** and the contributors of **[CBFD-Recompiled](https://github.com/sciaschi/CBFD-Recompiled)**, the PC port of Conker's Bad Fur Day (MIT), built on the [mkst/conker](https://github.com/mkst/conker) decompilation. Its game code, menus and settings are what this app runs. Thank you!",
+    "The **[N64Recomp](https://github.com/N64Recomp/N64Recomp)** and **[N64ModernRuntime](https://github.com/N64Recomp/N64ModernRuntime)** projects, which turn the N64 game into native code.",
+    "The **[RT64](https://github.com/rt64/rt64)** renderer, and [SDL](https://www.libsdl.org).",
+    "**Rare**, for the game."
+   ],
+   "footer": "Conker's Bad Fur Day is © Rare Ltd. Unofficial fan port, not affiliated with or endorsed by Rare, Microsoft or Nintendo. Built on Sean Ciaschi's [CBFD-Recompiled](https://github.com/sciaschi/CBFD-Recompiled).",
+   "shots_note": ""
   }
  ]
 }
