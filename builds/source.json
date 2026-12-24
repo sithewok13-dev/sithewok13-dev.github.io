@@ -15,15 +15,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 130",
-     "date": "2026-12-20T03:52:04Z",
-     "size": 23572053,
+     "version": "build 131",
+     "date": "2026-12-24T20:50:19Z",
+     "size": 23570901,
      "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa"
     }
    ],
-   "version": "build 130",
-   "versionDate": "2026-12-20T03:52:04Z",
-   "size": 23572053,
+   "version": "build 131",
+   "versionDate": "2026-12-24T20:50:19Z",
+   "size": 23570901,
    "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa",
    "appPermissions": {}
   },
@@ -37,15 +37,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 170",
-     "date": "2026-12-20T03:07:57Z",
-     "size": 8360894,
+     "version": "build 173",
+     "date": "2026-12-24T21:13:53Z",
+     "size": 8360946,
      "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 170",
-   "versionDate": "2026-12-20T03:07:57Z",
-   "size": 8360894,
+   "version": "build 173",
+   "versionDate": "2026-12-24T21:13:53Z",
+   "size": 8360946,
    "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -59,15 +59,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 170",
-     "date": "2026-12-20T03:07:57Z",
-     "size": 6194256,
+     "version": "build 173",
+     "date": "2026-12-24T21:13:43Z",
+     "size": 6147832,
      "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 170",
-   "versionDate": "2026-12-20T03:07:57Z",
-   "size": 6194256,
+   "version": "build 173",
+   "versionDate": "2026-12-24T21:13:43Z",
+   "size": 6147832,
    "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -81,15 +81,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 39",
-     "date": "2026-12-20T03:35:35Z",
-     "size": 17452694,
+     "version": "build 42",
+     "date": "2026-12-24T21:35:31Z",
+     "size": 21313253,
      "downloadURL": "https://github.com/sithewok13-dev/TheForceEngine/releases/download/ios-latest/DarkForces-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 39",
-   "versionDate": "2026-12-20T03:35:35Z",
-   "size": 17452694,
+   "version": "build 42",
+   "versionDate": "2026-12-24T21:35:31Z",
+   "size": 21313253,
    "downloadURL": "https://github.com/sithewok13-dev/TheForceEngine/releases/download/ios-latest/DarkForces-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -147,15 +147,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 111",
-     "date": "2026-12-20T03:13:27Z",
-     "size": 16005824,
+     "version": "build 112",
+     "date": "2026-12-24T20:03:43Z",
+     "size": 16006021,
      "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 111",
-   "versionDate": "2026-12-20T03:13:27Z",
-   "size": 16005824,
+   "version": "build 112",
+   "versionDate": "2026-12-24T20:03:43Z",
+   "size": 16006021,
    "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -235,15 +235,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 15",
-     "date": "2026-12-20T20:36:03Z",
-     "size": 3384682,
+     "version": "build 19",
+     "date": "2026-12-24T21:37:10Z",
+     "size": 3385000,
      "downloadURL": "https://github.com/sithewok13-dev/Commander-Genius/releases/download/ios-latest/Keen-ios.ipa"
     }
    ],
-   "version": "build 15",
-   "versionDate": "2026-12-20T20:36:03Z",
-   "size": 3384682,
+   "version": "build 19",
+   "versionDate": "2026-12-24T21:37:10Z",
+   "size": 3385000,
    "downloadURL": "https://github.com/sithewok13-dev/Commander-Genius/releases/download/ios-latest/Keen-ios.ipa",
    "appPermissions": {}
   },
@@ -257,15 +257,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 26",
-     "date": "2026-12-20T03:30:57Z",
-     "size": 1888532,
+     "version": "build 27",
+     "date": "2026-12-24T19:47:39Z",
+     "size": 1888525,
      "downloadURL": "https://github.com/sithewok13-dev/ECWolf/releases/download/ios-latest/Wolf3D-ios.ipa"
     }
    ],
-   "version": "build 26",
-   "versionDate": "2026-12-20T03:30:57Z",
-   "size": 1888532,
+   "version": "build 27",
+   "versionDate": "2026-12-24T19:47:39Z",
+   "size": 1888525,
    "downloadURL": "https://github.com/sithewok13-dev/ECWolf/releases/download/ios-latest/Wolf3D-ios.ipa",
    "appPermissions": {}
   },
@@ -279,15 +279,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 72",
-     "date": "2026-12-20T03:00:28Z",
-     "size": 10741529,
+     "version": "build 74",
+     "date": "2026-12-24T21:47:35Z",
+     "size": 10741512,
      "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 72",
-   "versionDate": "2026-12-20T03:00:28Z",
-   "size": 10741529,
+   "version": "build 74",
+   "versionDate": "2026-12-24T21:47:35Z",
+   "size": 10741512,
    "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -323,15 +323,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 52",
-     "date": "2026-12-24T16:44:39Z",
-     "size": 3996620,
+     "version": "build 54",
+     "date": "2026-12-24T21:32:07Z",
+     "size": 3996962,
      "downloadURL": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa"
     }
    ],
-   "version": "build 52",
-   "versionDate": "2026-12-24T16:44:39Z",
-   "size": 3996620,
+   "version": "build 54",
+   "versionDate": "2026-12-24T21:32:07Z",
+   "size": 3996962,
    "downloadURL": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa",
    "appPermissions": {}
   },
@@ -345,15 +345,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 1",
-     "date": "2026-12-24T04:07:03Z",
-     "size": 29534214,
+     "version": "build 2",
+     "date": "2026-12-24T19:41:08Z",
+     "size": 29534401,
      "downloadURL": "https://github.com/sithewok13-dev/UT2004/releases/download/ios-latest/UT2004.ipa"
     }
    ],
-   "version": "build 1",
-   "versionDate": "2026-12-24T04:07:03Z",
-   "size": 29534214,
+   "version": "build 2",
+   "versionDate": "2026-12-24T19:41:08Z",
+   "size": 29534401,
    "downloadURL": "https://github.com/sithewok13-dev/UT2004/releases/download/ios-latest/UT2004.ipa",
    "appPermissions": {}
   },
