@@ -2,10 +2,12 @@
 <!--
   sithewok13-dev.github.io: one page listing the owner's game ports and their
   latest public releases. The games are the GAMES list in the script below;
-  each one's releases are read from GitHub's public API when the page opens,
-  so a new release shows up with no edit here. If that fails (offline, or
-  GitHub's limit of 60 requests an hour per visitor), each card still links
-  to its releases page. No game data, logos or official artwork here.
+  each one's releases are read from GitHub's public API when the page opens
+  (each answer kept for 30 minutes in localStorage), so a new release shows
+  up with no edit here. If that fails (offline, or GitHub's limit of 60
+  requests an hour per visitor), each card uses builds/builds.json and the
+  last answer kept, else its Download is the repo's latest release page.
+  No game data, logos or official artwork here.
 -->
 <html lang="en">
 <head>
@@ -204,6 +206,63 @@ const GAMES = [
 
 const TEST_TAGS = ["ios-latest"];
 
+// GitHub answers each visitor's browser 60 times an hour, and every card asks
+// once, so each repo's answer is kept in localStorage for KEEP_MINUTES. When
+// GitHub doesn't answer (that limit, or offline), a card uses the builds page's
+// list (builds/builds.json, refreshed by the builds workflow) and the last
+// answer kept; with neither, Download is the repo's latest release page.
+const KEEP_MINUTES = 30;
+const KEEP_PREFIX = "releases:";
+
+// Only what fill() reads, so the kept answers stay small.
+function slim(r) {
+  return {
+    tag_name: r.tag_name, draft: !!r.draft, published_at: r.published_at, html_url: r.html_url,
+    body: (/^Build \d+/.exec(r.body || "") || [""])[0],
+    assets: (r.assets || []).map(a => ({ updated_at: a.updated_at }))
+  };
+}
+
+function keep(repo, list) {
+  const out = list.map(slim);
+  try { localStorage.setItem(KEEP_PREFIX + repo, JSON.stringify({ at: Date.now(), list: out })); } catch (e) {}
+  return out;
+}
+
+function kept(repo) {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEEP_PREFIX + repo));
+    return v && Array.isArray(v.list) && typeof v.at === "number" ? v : null;
+  } catch (e) { return null; }
+}
+
+let siteBuildsAsked = null;
+function siteBuilds() {
+  if (!siteBuildsAsked) siteBuildsAsked = fetch("/builds/builds.json")
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => Array.isArray(d.apps) ? d.apps : [])
+    .catch(() => []);
+  return siteBuildsAsked;
+}
+
+// The builds page's entries for a repo, as releases fill() can read.
+function fromSiteBuilds(apps, repo) {
+  return apps.filter(a => a.repo === repo && a.tag && a.release && a.built && !a.private)
+    .map(a => ({ tag_name: a.tag, draft: false, published_at: a.built, html_url: a.release,
+                 body: a.build ? "Build " + a.build : "", assets: [{ updated_at: a.built }] }));
+}
+
+// One release per tag, the most recently updated.
+function mergeReleases(...lists) {
+  const by = new Map();
+  const t = r => [r.published_at].concat((r.assets || []).map(x => x.updated_at)).sort().pop() || "";
+  for (const r of [].concat(...lists)) {
+    const o = by.get(r.tag_name);
+    if (!o || t(r) > t(o)) by.set(r.tag_name, r);
+  }
+  return [...by.values()];
+}
+
 function el(tag, props, ...kids) {
   const e = document.createElement(tag);
   Object.assign(e, props || {});
@@ -276,14 +335,23 @@ function card(g) {
     if (testUrl) status.append(el("p", { className: "sub" }, "Or try the ", el("a", { href: testUrl, textContent: "latest test build" }), " (changes often, may have bugs)."));
   }
 
+  const saved = kept(g.repo);
+  if (saved && Date.now() - saved.at < KEEP_MINUTES * 60000) {
+    fill(saved.list);
+    return c;
+  }
   fetch("https://api.github.com/repos/" + g.repo + "/releases?per_page=20")
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(fill)
-    .catch(() => {
+    .then(list => fill(keep(g.repo, list)))
+    .catch(() => siteBuilds().then(apps => {
+      // GitHub didn't answer: the builds page's list and the last answer kept
+      // here, however old, the newest of each release.
+      const list = mergeReleases(fromSiteBuilds(apps, g.repo), saved ? saved.list : []);
+      if (list.length) { fill(list); return; }
       status.replaceChildren(el("p", { className: "sub", textContent: "Couldn't load the latest release just now." }));
-      buttons.append(button("See releases", releases));
+      buttons.append(button("Download", releases + "/latest"));
       finish(null);
-    });
+    }));
   return c;
 }
 
