@@ -194,6 +194,22 @@
    "release": "https://github.com/sithewok13-dev/ECWolf/releases/tag/ios-latest"
   },
   {
+   "id": "postal",
+   "name": "POSTAL",
+   "about": "The 1997 isometric shooter",
+   "repo": "sithewok13-dev/POSTAL-SourceCode",
+   "bundle": "io.github.sithewok13.postal",
+   "private": false,
+   "status": "ok",
+   "build": 57,
+   "date": "2026-12-24",
+   "built": "2026-12-24T21:04:44Z",
+   "size": 1192996,
+   "tag": "ios-latest",
+   "download": "https://github.com/sithewok13-dev/POSTAL-SourceCode/releases/download/ios-latest/postal-ios.ipa",
+   "release": "https://github.com/sithewok13-dev/POSTAL-SourceCode/releases/tag/ios-latest"
+  },
+  {
    "id": "doom3",
    "name": "DOOM 3",
    "about": "dhewm3",

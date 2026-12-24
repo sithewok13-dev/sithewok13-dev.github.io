@@ -2,10 +2,28 @@
 # Feather source) from each app's GitHub release. Private repos need the
 # RELEASES_TOKEN secret (read-only, sithewok13-dev) and
 # RELEASES_TOKEN_RELITH_DEV (read-only, relith-dev); without it they show "no access".
+#
+# GitHub runs the 10-minute schedule only every few hours (Dec 2026: 3 to 7 hours
+# apart), so the page can be that far behind. Two ways to refresh it at once:
+#   - by hand: Actions > builds > Run workflow (works from the GitHub app too);
+#   - from a port's CI, after it publishes its release, with this step:
+#       - name: Tell the builds page
+#         env:
+#           BUILDS_PING_TOKEN: ${{ secrets.BUILDS_PING_TOKEN }}
+#         run: |
+#           [ -n "$BUILDS_PING_TOKEN" ] || exit 0
+#           curl -fsS -X POST -H "Authorization: Bearer $BUILDS_PING_TOKEN" \
+#             -H "Accept: application/vnd.github+json" -d '{"event_type":"build-published"}' \
+#             https://api.github.com/repos/sithewok13-dev/sithewok13-dev.github.io/dispatches || true
+#     A port's own GITHUB_TOKEN can't do this (it only reaches its own repo): it
+#     needs a fine-grained token for this repo with "Contents: read and write",
+#     saved as the secret BUILDS_PING_TOKEN in each port. Without it the step is
+#     skipped and the schedule still catches up.
 name: builds
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # off the top of the hour, when GitHub drops the most scheduled runs
+    - cron: "7-59/10 * * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [build-published]

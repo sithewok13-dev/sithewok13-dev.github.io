@@ -270,6 +270,28 @@
    "appPermissions": {}
   },
   {
+   "name": "POSTAL",
+   "bundleIdentifier": "io.github.sithewok13.postal",
+   "developerName": "sithewok",
+   "subtitle": "The 1997 isometric shooter",
+   "localizedDescription": "The 1997 isometric shooter. Test build; bring your own game files.",
+   "iconURL": "https://sithewok13-dev.github.io/builds/icons/postal.png",
+   "tintColor": "8e3aa8",
+   "versions": [
+    {
+     "version": "build 57",
+     "date": "2026-12-24T21:04:44Z",
+     "size": 1192996,
+     "downloadURL": "https://github.com/sithewok13-dev/POSTAL-SourceCode/releases/download/ios-latest/postal-ios.ipa"
+    }
+   ],
+   "version": "build 57",
+   "versionDate": "2026-12-24T21:04:44Z",
+   "size": 1192996,
+   "downloadURL": "https://github.com/sithewok13-dev/POSTAL-SourceCode/releases/download/ios-latest/postal-ios.ipa",
+   "appPermissions": {}
+  },
+  {
    "name": "DOOM 3",
    "bundleIdentifier": "com.sithewok.doom3",
    "developerName": "sithewok",
