@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:10:15Z",
+ "updated": "2026-12-24T16:50:34Z",
  "apps": [
   {
    "id": "raze",
@@ -297,10 +297,10 @@
    "bundle": "io.github.sithewok13.sote",
    "private": false,
    "status": "ok",
-   "build": 51,
+   "build": 52,
    "date": "2026-12-24",
-   "built": "2026-12-24T03:57:01Z",
-   "size": 3996619,
+   "built": "2026-12-24T16:44:39Z",
+   "size": 3996620,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa",
    "release": "https://github.com/sithewok13-dev/sote-ios/releases/tag/ios-latest"

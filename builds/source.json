@@ -323,15 +323,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 51",
-     "date": "2026-12-24T03:57:01Z",
-     "size": 3996619,
+     "version": "build 52",
+     "date": "2026-12-24T16:44:39Z",
+     "size": 3996620,
      "downloadURL": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa"
     }
    ],
-   "version": "build 51",
-   "versionDate": "2026-12-24T03:57:01Z",
-   "size": 3996619,
+   "version": "build 52",
+   "versionDate": "2026-12-24T16:44:39Z",
+   "size": 3996620,
    "downloadURL": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa",
    "appPermissions": {}
   },
