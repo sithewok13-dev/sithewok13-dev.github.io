@@ -64,7 +64,7 @@
 
   <footer>
     <p><b>Bring your own game.</b> No game files are included or shared here: each app needs your own copy of the game, and each guide says how to copy it in.</p>
-    <p>Fan projects, not affiliated with or endorsed by Lucasfilm, Disney, Croteam, Devolver Digital, id Software, Bethesda, Valve, Gearbox, 3D Realms, Atari, Nightdive Studios, Running With Scissors, Konami, Rare, Microsoft or Nintendo. All trademarks belong to their owners.</p>
+    <p>Fan projects, not affiliated with or endorsed by Lucasfilm, Disney, Croteam, Devolver Digital, id Software, Bethesda, Valve, Gearbox, 3D Realms, Atari, Nightdive Studios, Running With Scissors, Konami, Rare, Epic Games, Microsoft or Nintendo. All trademarks belong to their owners.</p>
     <p>Each game's newest release is read from GitHub when this page opens.</p>
   </footer>
 </main>
@@ -182,13 +182,23 @@ const GAMES = [
     "guide": "https://github.com/sithewok13-dev/silent-hill-3-builder"
   },
   {
-    "repo": "sithewok13-dev/ut2004-builder",
+    "repo": "sithewok13-dev/UT2004",
     "title": "Unreal Tournament 2004",
-    "apps": "Build your own: the game files are free",
-    "builder": true,
+    "apps": "App: UT2004, built on K-Adam's UT2004 Modernized. The game files are free: the app downloads them on its first start.",
     "page": "https://sithewok13-dev.github.io/ut2004/",
     "image": "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-face3.jpg",
-    "guide": "https://github.com/sithewok13-dev/ut2004-builder"
+    "guide": "https://github.com/sithewok13-dev/ut2004-builder#installing",
+    "sidestore": "https://sithewok13-dev.github.io/ut2004/#add-sidestore",
+    "alt": { "text": "Or build it yourself with the builder", "url": "https://github.com/sithewok13-dev/ut2004-builder" }
+  },
+  {
+    "repo": "sithewok13-dev/sote-ios",
+    "title": "Star Wars: Shadows of the Empire",
+    "apps": "App: SotE, built on SotE-Recomp (N64Recomp). Needs your own ROM (USA, v1.2).",
+    "page": "https://sithewok13-dev.github.io/sote/",
+    "guide": "https://github.com/sithewok13-dev/sote-ios/blob/main/docs/RELEASE_NOTES.md",
+    "sidestore": "https://sithewok13-dev.github.io/sote/#add-sidestore",
+    "alt": { "text": "Or build it yourself with the builder", "url": "https://github.com/sithewok13-dev/sote-builder" }
   }
 ];
 
@@ -216,6 +226,7 @@ function card(g) {
   const platforms = el("ul", { className: "platforms" },
     el("li", {}, el("b", { textContent: "iPhone and iPad: " }), "the main version."));
   if (g.other) platforms.append(el("li", { className: "exp", textContent: g.other }));
+  if (g.alt) platforms.append(el("li", { className: "exp" }, el("a", { href: g.alt.url, textContent: g.alt.text }), "."));
 
   const c = el("section", { className: "card" },
     g.image ? el("a", { href: g.page || g.guide }, el("img", { className: "thumb", src: g.image, alt: g.title, loading: "lazy" })) : null,

@@ -4,21 +4,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unreal Tournament 2004 on iPhone: build your own (unofficial)</title>
-<meta name="description" content="Unreal Tournament 2004 on iPhone and iPad, built for free, with touch controls, bots, a photo camera with group selfies, and LAN and online play.">
+<title>Unreal Tournament 2004 on iPhone and iPad: unofficial iOS port</title>
+<meta name="description" content="Unreal Tournament 2004 on iPhone and iPad, free, with touch controls, bots, a photo camera with group selfies, and LAN and online play. Download the app; it gets the free game files itself.">
 <meta name="keywords" content="UT2004 iPhone, UT2004 iOS, Unreal Tournament 2004 iPhone, Unreal Tournament iOS">
 <link rel="canonical" href="https://sithewok13-dev.github.io/ut2004/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sithewok's Game Ports">
-<meta property="og:title" content="UT2004 for iPhone: build your own">
-<meta property="og:description" content="Unreal Tournament 2004 on iPhone and iPad, built for free, with touch controls, bots, a photo camera with group selfies, and LAN and online play.">
+<meta property="og:title" content="UT2004 for iPhone and iPad">
+<meta property="og:description" content="Unreal Tournament 2004 on iPhone and iPad, free, with touch controls, bots, a photo camera with group selfies, and LAN and online play. Download the app; it gets the free game files itself.">
 <meta property="og:url" content="https://sithewok13-dev.github.io/ut2004/">
 <meta property="og:image" content="https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-face3.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="UT2004 for iPhone: build your own">
-<meta name="twitter:description" content="Unreal Tournament 2004 on iPhone and iPad, built for free, with touch controls, bots, a photo camera with group selfies, and LAN and online play.">
+<meta name="twitter:title" content="UT2004 for iPhone and iPad">
+<meta name="twitter:description" content="Unreal Tournament 2004 on iPhone and iPad, free, with touch controls, bots, a photo camera with group selfies, and LAN and online play. Download the app; it gets the free game files itself.">
 <meta name="twitter:image" content="https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-face3.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "UT2004 for iPhone: build your own", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Unreal Tournament 2004 on iPhone and iPad, built for free, with touch controls, bots, a photo camera with group selfies, and LAN and online play.", "url": "https://sithewok13-dev.github.io/ut2004/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "screenshot": ["https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-face3.jpg", "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-torlan.jpg", "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/torlan-goliath.jpg", "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/deck17-fight-hud.jpg"]}</script>
+<link rel="icon" href="https://raw.githubusercontent.com/sithewok13-dev/UT2004/claude/adoring-davinci-ieg32j/Android/app/src/main/res/mipmap-mdpi/ic_launcher.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/sithewok13-dev/UT2004/claude/adoring-davinci-ieg32j/Android/app/src/main/res/mipmap-mdpi/ic_launcher.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "UT2004 for iPhone and iPad", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Unreal Tournament 2004 on iPhone and iPad, free, with touch controls, bots, a photo camera with group selfies, and LAN and online play. Download the app; it gets the free game files itself.", "url": "https://sithewok13-dev.github.io/ut2004/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "screenshot": ["https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-face3.jpg", "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-torlan.jpg", "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/torlan-goliath.jpg", "https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/deck17-fight-hud.jpg"]}</script>
 <style>
   :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f5f66; --accent: #8e3aa8; --on-accent: #ffffff; --line: #d9d9de; --code: #f2f2f5; --card: #f6f6f8; --note: #fff6dc; --note-line: #e8d38f; }
   @media (prefers-color-scheme: dark) {
@@ -56,14 +58,22 @@
 <body>
 <main>
   <nav><a href="https://sithewok13-dev.github.io/">Sithewok's Game Ports</a></nav>
-  <h1>UT2004 for iPhone: build your own</h1>
-  <p class="lead">Unreal Tournament 2004 on iPhone and iPad, running natively (no emulator), built for free in your own copy of the builder. The game itself is free: the app downloads it on its first start.</p>
+  <h1>UT2004 for iPhone and iPad</h1>
+  <p class="lead">Unreal Tournament 2004 on iPhone and iPad, running natively (no emulator), with touch controls. Download the app and sideload it. The game itself is free: the app downloads it on its first start.</p>
   <img class="hero" src="https://raw.githubusercontent.com/sithewok13-dev/ut2004-builder/main/docs/screenshots/selfie-face3.jpg" alt="A CAMERA group selfie on CTF-Face3: the player in red armour holds the phone out, seven bots pose behind him in front of a sandstone pyramid under a starry space sky.">
-  <p><b>You need a free GitHub account and an iPhone or iPad with iOS 18. The game files are free, with Epic&#x27;s permission: the app downloads them for you.</b></p>
+  <p><b>You need an iPhone or iPad with iOS 18. The game files are free, with Epic&#x27;s permission: the app downloads them for you on its first start. No game files are in the app.</b></p>
   <h2>Install</h2>
-  <p>You make the app yourself, for free, from your phone: make your own copy of the builder and GitHub builds the app for you. The builder&#x27;s page walks you through it step by step.</p>
+  <p>Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way. Then open UT2004: on its first start it downloads the free game files for you (ten maps, about 1 GB, or the whole game from the Internet Archive), or uses a UT2004 folder you copied into Files &gt; On My iPhone &gt; UT2004.</p>
   <div class="buttons">
-    <a class="button" href="https://github.com/sithewok13-dev/ut2004-builder">Build your own</a>
+    <a class="button" id="add-sidestore-button" href="sidestore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FUT2004%2Fclaude%2Fadoring-davinci-ieg32j%2Fpackaging%2Fios%2Faltstore-source.json">Add to SideStore</a>
+    <a class="button" id="add-altstore-button" href="altstore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FUT2004%2Fclaude%2Fadoring-davinci-ieg32j%2Fpackaging%2Fios%2Faltstore-source.json">Add to AltStore</a>
+  </div>
+  <p class="small">These buttons only work once SideStore or AltStore is on your phone. If a button does nothing, add the source by hand (in the app's Sources, tap +) with this address:<br><code>https://raw.githubusercontent.com/sithewok13-dev/UT2004/claude/adoring-davinci-ieg32j/packaging/ios/altstore-source.json</code></p>
+  <p>Or download the .ipa from the releases page and install it with any sideloading tool (Feather, Sideloadly, a signing service):</p>
+  <div class="buttons">
+    <a class="button" href="https://github.com/sithewok13-dev/UT2004/releases/latest">Releases (download the .ipa)</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/ut2004-builder#installing">Full guide</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/ut2004-builder">Or build your own</a>
   </div>
   <h2>Cool features</h2>
   <ul>
@@ -92,7 +102,7 @@
   <h2>Thank you</h2>
   <p>Thank you to:</p>
   <ul>
-    <li><b><a href="https://github.com/K-Adam">K-Adam</a></b>, who made <b><a href="https://github.com/K-Adam/UT2004">UT2004 Modernized</a></b>: UT2004 brought to modern systems (Windows, Linux, Android and the web). The iPhone version is built on it, and the app&#x27;s ten-map download comes from its server. Thank you!</li>
+    <li><b><a href="https://github.com/K-Adam">K-Adam</a></b>, who made <b><a href="https://github.com/K-Adam/UT2004">UT2004 Modernized</a></b>: UT2004 brought to modern systems (Windows, Linux, Android and the web). The iPhone version is built on it, and the app&#x27;s ten-map download comes from its server. Thank you! (K-Adam&#x27;s <a href="https://github.com/K-Adam/UT2004#ownership">ownership and takedown note</a>: contact@ut2004.dev.)</li>
     <li><b><a href="https://www.oldunreal.com">OldUnreal</a></b>, who keep the classic Unreal games alive and, with Epic&#x27;s permission, made UT2004 free to download again in 2026.</li>
     <li><b>The <a href="https://archive.org/details/ut2004-3369">Internet Archive</a></b>, which hosts the free game download.</li>
     <li><b>Epic Games and Digital Extremes</b>, for making Unreal Tournament 2004.</li>
@@ -102,8 +112,16 @@
   <ul>
     <li><a href="https://github.com/sithewok13-dev/ut2004-builder">Source code on GitHub</a></li>
     <li><a href="https://github.com/sithewok13-dev/ut2004-builder/issues">Report a bug</a> (here, not to the upstream project)</li>
+    <li><a href="https://github.com/sithewok13-dev/UT2004/tree/claude/adoring-davinci-ieg32j">The iPhone port&#x27;s source code</a>, on K-Adam&#x27;s UT2004 Modernized</li>
   </ul>
-  <footer><p>Unreal and Unreal Tournament are trademarks of Epic Games. Not affiliated with or endorsed by Epic Games.</p></footer>
+  <footer><p>Unreal and Unreal Tournament are trademarks of Epic Games. UT2004&#x27;s original code and content belong to Epic Games. Unofficial fan port, not affiliated with or endorsed by Epic Games. Built on K-Adam&#x27;s <a href="https://github.com/K-Adam/UT2004">UT2004 Modernized</a>; see its <a href="https://github.com/K-Adam/UT2004#ownership">ownership and takedown note</a>.</p></footer>
 </main>
+<script>
+  // #add-sidestore / #add-altstore: open that app's "add source" screen at once
+  (function () {
+    var id = { "#add-sidestore": "add-sidestore-button", "#add-altstore": "add-altstore-button" }[location.hash];
+    if (id) location.href = document.getElementById(id).href;
+  })();
+</script>
 </body>
 </html>
