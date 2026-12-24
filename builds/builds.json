@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:13:30Z",
+ "updated": "2026-12-24T04:10:15Z",
  "apps": [
   {
    "id": "raze",
@@ -297,13 +297,29 @@
    "bundle": "io.github.sithewok13.sote",
    "private": false,
    "status": "ok",
-   "build": 50,
-   "date": "2026-12-20",
-   "built": "2026-12-20T03:46:07Z",
-   "size": 3996620,
+   "build": 51,
+   "date": "2026-12-24",
+   "built": "2026-12-24T03:57:01Z",
+   "size": 3996619,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa",
    "release": "https://github.com/sithewok13-dev/sote-ios/releases/tag/ios-latest"
+  },
+  {
+   "id": "ut2004",
+   "name": "UT2004",
+   "about": "Unreal Tournament 2004 (UT2004 Modernized)",
+   "repo": "sithewok13-dev/UT2004",
+   "bundle": "org.ut2004.game",
+   "private": false,
+   "status": "ok",
+   "build": 1,
+   "date": "2026-12-24",
+   "built": "2026-12-24T04:07:03Z",
+   "size": 29534214,
+   "tag": "ios-latest",
+   "download": "https://github.com/sithewok13-dev/UT2004/releases/download/ios-latest/UT2004.ipa",
+   "release": "https://github.com/sithewok13-dev/UT2004/releases/tag/ios-latest"
   },
   {
    "id": "vpx",
