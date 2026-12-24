@@ -169,15 +169,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 43",
-     "date": "2026-12-20T03:27:23Z",
-     "size": 8141369,
+     "version": "build 45",
+     "date": "2026-12-24T22:09:35Z",
+     "size": 8140709,
      "downloadURL": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussam-ios.ipa"
     }
    ],
-   "version": "build 43",
-   "versionDate": "2026-12-20T03:27:23Z",
-   "size": 8141369,
+   "version": "build 45",
+   "versionDate": "2026-12-24T22:09:35Z",
+   "size": 8140709,
    "downloadURL": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussam-ios.ipa",
    "appPermissions": {}
   },
@@ -191,15 +191,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 43",
-     "date": "2026-12-20T03:27:23Z",
-     "size": 8406771,
+     "version": "build 45",
+     "date": "2026-12-24T22:09:35Z",
+     "size": 8405441,
      "downloadURL": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussamse-ios.ipa"
     }
    ],
-   "version": "build 43",
-   "versionDate": "2026-12-20T03:27:23Z",
-   "size": 8406771,
+   "version": "build 45",
+   "versionDate": "2026-12-24T22:09:35Z",
+   "size": 8405441,
    "downloadURL": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussamse-ios.ipa",
    "appPermissions": {}
   },
