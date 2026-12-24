@@ -232,7 +232,11 @@ function keep(repo, list) {
 function kept(repo) {
   try {
     const v = JSON.parse(localStorage.getItem(KEEP_PREFIX + repo));
-    return v && Array.isArray(v.list) && typeof v.at === "number" ? v : null;
+    // Every item as slim() writes it, so an old or edited entry can't break
+    // fill() (which would stop this card and the ones after it).
+    const ok = r => r && typeof r === "object" && typeof r.tag_name === "string" &&
+      (r.assets === undefined || (Array.isArray(r.assets) && r.assets.every(a => a && typeof a === "object")));
+    return v && typeof v.at === "number" && Array.isArray(v.list) && v.list.every(ok) ? v : null;
   } catch (e) { return null; }
 }
 
