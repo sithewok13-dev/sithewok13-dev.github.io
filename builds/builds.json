@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:07:04Z",
+ "updated": "2026-12-25T21:44:56Z",
  "apps": [
   {
    "id": "raze",
@@ -105,10 +105,10 @@
    "bundle": "com.sithewok.xash3d",
    "private": false,
    "status": "ok",
-   "build": 114,
+   "build": 115,
    "date": "2026-12-25",
-   "built": "2026-12-25T19:59:06Z",
-   "size": 16006330,
+   "built": "2026-12-25T20:53:42Z",
+   "size": 16007115,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/tag/ios-latest"
@@ -216,7 +216,14 @@
    "repo": "sithewok13-dev/Postal-2-iOS",
    "bundle": "com.postal2.ios",
    "private": false,
-   "status": "no release"
+   "status": "ok",
+   "build": 8,
+   "date": "2026-12-25",
+   "built": "2026-12-25T20:28:13Z",
+   "size": 38236046,
+   "tag": "ios-latest",
+   "download": "https://github.com/sithewok13-dev/Postal-2-iOS/releases/download/ios-latest/Postal2-iOS-unsigned.ipa",
+   "release": "https://github.com/sithewok13-dev/Postal-2-iOS/releases/tag/ios-latest"
   },
   {
    "id": "doom3",
@@ -226,10 +233,10 @@
    "bundle": "com.sithewok.doom3",
    "private": false,
    "status": "ok",
-   "build": 75,
+   "build": 76,
    "date": "2026-12-25",
-   "built": "2026-12-25T16:53:22Z",
-   "size": 10741508,
+   "built": "2026-12-25T20:49:51Z",
+   "size": 10741024,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/doom3-ios/releases/tag/ios-latest"
@@ -331,10 +338,10 @@
    "bundle": "org.ut2004.game",
    "private": false,
    "status": "ok",
-   "build": 4,
-   "date": "2026-12-24",
-   "built": "2026-12-24T23:01:37Z",
-   "size": 29534389,
+   "build": 5,
+   "date": "2026-12-25",
+   "built": "2026-12-25T20:14:16Z",
+   "size": 29535411,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/UT2004/releases/download/ios-latest/UT2004.ipa",
    "release": "https://github.com/sithewok13-dev/UT2004/releases/tag/ios-latest"
