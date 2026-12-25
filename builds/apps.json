@@ -19,7 +19,7 @@
     { "id": "nolf2", "name": "NOLF2", "about": "No One Lives Forever 2", "repo": "sithewok13-dev/nolf2", "tags": ["ios-latest"], "asset": "\\.ipa$", "bundle": "io.github.sithewok13.nolf2" },
     { "id": "sh2", "name": "Silent Hill 2", "about": "", "repo": "sithewok13-dev/sh2-ios-build", "tags": ["app"], "asset": "^SH2\\.ipa$", "bundle": "com.sithewok.sh2", "private": true },
     { "id": "sh3", "name": "Silent Hill 3", "about": "", "repo": "sithewok13-dev/sh3-ios-build", "tags": ["app"], "asset": "^SH3\\.ipa$", "bundle": "com.sithewok.sh3", "private": true },
-    { "id": "conker", "name": "Conker", "about": "Conker's Bad Fur Day", "repo": "sithewok13-dev/conker-ios", "tags": ["*"], "asset": "\\.ipa$", "bundle": "io.github.sithewok13.conker", "private": true },
+    { "id": "conker", "name": "Conker", "about": "Conker's Bad Fur Day", "repo": "sithewok13-dev/conker-port", "tags": ["*"], "asset": "\\.ipa$", "bundle": "io.github.sithewok13.conker" },
     { "id": "sote", "name": "Shadows of the Empire", "about": "", "repo": "sithewok13-dev/sote-ios", "tags": ["ios-latest", "*"], "asset": "\\.ipa$", "bundle": "io.github.sithewok13.sote" },
     { "id": "ut2004", "name": "UT2004", "about": "Unreal Tournament 2004 (UT2004 Modernized)", "repo": "sithewok13-dev/UT2004", "tags": ["ios-latest"], "asset": "^UT2004\\.ipa$", "bundle": "org.ut2004.game" },
     { "id": "vpx", "name": "Visual Pinball", "about": "", "repo": "sithewok13-dev/vpinball", "tags": ["ios-latest"], "asset": "\\.ipa$", "bundle": "org.vpinball.vpinball-bgfx" },
