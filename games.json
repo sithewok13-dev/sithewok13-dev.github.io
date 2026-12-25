@@ -766,6 +766,57 @@
    "footer": "Based on the [POSTAL source code](https://github.com/RWS-Studios/POSTAL-SourceCode) released by Running With Scissors, under the GNU GPL v2. Unofficial fan port, not affiliated with or endorsed by Running With Scissors. POSTAL is a trademark of Running With Scissors."
   },
   {
+   "slug": "postal-2",
+   "repo": "sithewok13-dev/Postal-2-iOS",
+   "title": "POSTAL 2 for iPhone and iPad",
+   "page_title": "POSTAL 2 on iPhone and iPad: unofficial native iOS port",
+   "description": "Play POSTAL 2 on iPhone and iPad with touch controls, a weapon wheel, a cheat button and a camera: an unofficial native port by erdogan-k, built with Rust, Bevy and Metal. Bring your own game files.",
+   "lead": "POSTAL 2, Running With Scissors' open-world shooter, on iPhone and iPad: a native port made by erdogan-k, rebuilt in Rust with Bevy and drawn with Metal, with touch controls made for it.",
+   "need": "You need your own copy of POSTAL 2 for PC (Steam or GOG) and an iPhone or iPad with iOS 16 or later. No game files are included: the app reads them from your device.",
+   "source": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/packaging/ios/altstore-source.json",
+   "icon": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/icon.png",
+   "keywords": [
+    "POSTAL 2 iPhone",
+    "POSTAL 2 iOS",
+    "POSTAL 2 iPad",
+    "POSTAL 2 sideload",
+    "POSTAL 2 Bevy"
+   ],
+   "screenshots": [],
+   "install_lead": "Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way. Open Postal 2 once, then copy the System, Maps, Textures, Sounds, StaticMeshes, Animations, Music and KarmaData folders from your POSTAL 2 for PC into Files > On My iPhone > Postal 2 > Postal2, and open it again.",
+   "buttons": [
+    {
+     "text": "Releases (download the .ipa)",
+     "url": "https://github.com/sithewok13-dev/Postal-2-iOS/releases/latest",
+     "primary": true
+    },
+    {
+     "text": "Full guide",
+     "url": "https://github.com/sithewok13-dev/Postal-2-iOS#readme"
+    }
+   ],
+   "features": [
+    "**Native, not emulated:** POSTAL 2 rebuilt for iPhone and iPad in Rust, with its own script interpreter, physics and sound, drawn with Bevy on Metal.",
+    "**Touch controls made for the game:** a stick appears under your left thumb (push up onto the arrows to run), drag anywhere else to look. The game's own icons are buttons: tap the weapon for the next one, or slide for the weapon wheel.",
+    "**Quick save and quick load** with a short hold on SAVE or LOAD, and CONTINUE loads your newest save.",
+    "**A cheat button:** god mode, every weapon and endless ammo, plus noclip, slow motion, low gravity, third person and a list of every day and level.",
+    "**A camera:** photos, selfies, bursts, and stopping the world to fly round it. Pictures go to your Photos.",
+    "**Gyro aiming** if you like it, **60 or 120 frames a second**, buttons you can move and resize, and **game controllers**."
+   ],
+   "sorry": [
+    "**Sorry about the bugs.** The iPhone version is new, so please expect bugs, and back up your saves. Found one? Please [report it here](https://github.com/sithewok13-dev/Postal-2-iOS/issues), not to Running With Scissors, and say what you were doing (game_log.txt from the app's folder in Files helps)."
+   ],
+   "thanks_lead": "This port stands on the work of many people. Thank you to:",
+   "thanks": [
+    "**[erdogan-k](https://github.com/erdogan-k)**, who made this iOS port ([erdogan-k/Postal-2-iOS](https://github.com/erdogan-k/Postal-2-iOS)): POSTAL 2 rebuilt natively for iPhone and iPad. Thank you!",
+    "**Running With Scissors** (Vince Desi and the whole team), for making POSTAL 2.",
+    "**[Bevy](https://bevyengine.org)** and its contributors, with [wgpu](https://wgpu.rs) and [winit](https://github.com/rust-windowing/winit), and **the Rust community**, whose crates (rodio, lewton, glam, rayon, mimalloc and more) the code uses.",
+    "**[XcodeGen](https://github.com/yonaskolb/XcodeGen)**, which makes the Xcode project."
+   ],
+   "footer": "Unofficial fan port, not affiliated with or endorsed by Running With Scissors. POSTAL 2 is a trademark of Running With Scissors. Game data is not included. Made by [erdogan-k](https://github.com/erdogan-k/Postal-2-iOS).",
+   "shots_note": ""
+  },
+  {
    "slug": "silent-hill-2",
    "repo": "sithewok13-dev/silent-hill-2-builder",
    "title": "Silent Hill 2 for iPhone: build your own",

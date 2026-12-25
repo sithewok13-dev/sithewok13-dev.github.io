@@ -1,0 +1,109 @@
+<!doctype html>
+<!-- Made by tools/make_game_pages.py from games.json: edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POSTAL 2 on iPhone and iPad: unofficial native iOS port</title>
+<meta name="description" content="Play POSTAL 2 on iPhone and iPad with touch controls, a weapon wheel, a cheat button and a camera: an unofficial native port by erdogan-k, built with Rust, Bevy and Metal. Bring your own game files.">
+<meta name="keywords" content="POSTAL 2 iPhone, POSTAL 2 iOS, POSTAL 2 iPad, POSTAL 2 sideload, POSTAL 2 Bevy">
+<link rel="canonical" href="https://sithewok13-dev.github.io/postal-2/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sithewok's Game Ports">
+<meta property="og:title" content="POSTAL 2 for iPhone and iPad">
+<meta property="og:description" content="Play POSTAL 2 on iPhone and iPad with touch controls, a weapon wheel, a cheat button and a camera: an unofficial native port by erdogan-k, built with Rust, Bevy and Metal. Bring your own game files.">
+<meta property="og:url" content="https://sithewok13-dev.github.io/postal-2/">
+<meta property="og:image" content="https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="POSTAL 2 for iPhone and iPad">
+<meta name="twitter:description" content="Play POSTAL 2 on iPhone and iPad with touch controls, a weapon wheel, a cheat button and a camera: an unofficial native port by erdogan-k, built with Rust, Bevy and Metal. Bring your own game files.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/icon.png">
+<link rel="icon" href="https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/icon.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "POSTAL 2 for iPhone and iPad", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Play POSTAL 2 on iPhone and iPad with touch controls, a weapon wheel, a cheat button and a camera: an unofficial native port by erdogan-k, built with Rust, Bevy and Metal. Bring your own game files.", "url": "https://sithewok13-dev.github.io/postal-2/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f5f66; --accent: #8e3aa8; --on-accent: #ffffff; --line: #d9d9de; --code: #f2f2f5; --card: #f6f6f8; --note: #fff6dc; --note-line: #e8d38f; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  }
+  :root[data-theme="dark"] { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { font-size: 0.9em; margin-bottom: 12px; }
+  h1 { font-size: 1.6em; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.15em; margin: 28px 0 8px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  .hero { width: 100%; height: auto; border-radius: 12px; display: block; margin: 16px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  .button { display: inline-block; padding: 12px 18px; border-radius: 12px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; }
+  .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  code { background: var(--code); border-radius: 6px; padding: 2px 5px; font-size: 0.85em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 4px; }
+  li, p { overflow-wrap: break-word; }
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 12px 14px; margin: 20px 0; }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 6px; }
+  .shots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 16px 0; }
+  @media (min-width: 700px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .shots figcaption { color: var(--muted); font-size: 0.8em; margin-top: 3px; }
+  .small { color: var(--muted); font-size: 0.85em; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85em; }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="https://sithewok13-dev.github.io/">Sithewok's Game Ports</a></nav>
+  <h1>POSTAL 2 for iPhone and iPad</h1>
+  <p class="lead">POSTAL 2, Running With Scissors&#x27; open-world shooter, on iPhone and iPad: a native port made by erdogan-k, rebuilt in Rust with Bevy and drawn with Metal, with touch controls made for it.</p>
+  <p><b>You need your own copy of POSTAL 2 for PC (Steam or GOG) and an iPhone or iPad with iOS 16 or later. No game files are included: the app reads them from your device.</b></p>
+  <h2>Install</h2>
+  <p>Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way. Open Postal 2 once, then copy the System, Maps, Textures, Sounds, StaticMeshes, Animations, Music and KarmaData folders from your POSTAL 2 for PC into Files &gt; On My iPhone &gt; Postal 2 &gt; Postal2, and open it again.</p>
+  <div class="buttons">
+    <a class="button" id="add-sidestore-button" href="sidestore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FPostal-2-iOS%2Frefs%2Fheads%2Fclaude%2Frelaxed-ride-h5e19v%2Fpackaging%2Fios%2Faltstore-source.json">Add to SideStore</a>
+    <a class="button" id="add-altstore-button" href="altstore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsithewok13-dev%2FPostal-2-iOS%2Frefs%2Fheads%2Fclaude%2Frelaxed-ride-h5e19v%2Fpackaging%2Fios%2Faltstore-source.json">Add to AltStore</a>
+  </div>
+  <p class="small">These buttons only work once SideStore or AltStore is on your phone. If a button does nothing, add the source by hand (in the app's Sources, tap +) with this address:<br><code>https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/packaging/ios/altstore-source.json</code></p>
+  <p>Or download the .ipa from the releases page and install it with any sideloading tool (Feather, Sideloadly, a signing service):</p>
+  <div class="buttons">
+    <a class="button" href="https://github.com/sithewok13-dev/Postal-2-iOS/releases/latest">Releases (download the .ipa)</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/Postal-2-iOS#readme">Full guide</a>
+  </div>
+  <h2>Cool features</h2>
+  <ul>
+    <li><b>Native, not emulated:</b> POSTAL 2 rebuilt for iPhone and iPad in Rust, with its own script interpreter, physics and sound, drawn with Bevy on Metal.</li>
+    <li><b>Touch controls made for the game:</b> a stick appears under your left thumb (push up onto the arrows to run), drag anywhere else to look. The game&#x27;s own icons are buttons: tap the weapon for the next one, or slide for the weapon wheel.</li>
+    <li><b>Quick save and quick load</b> with a short hold on SAVE or LOAD, and CONTINUE loads your newest save.</li>
+    <li><b>A cheat button:</b> god mode, every weapon and endless ammo, plus noclip, slow motion, low gravity, third person and a list of every day and level.</li>
+    <li><b>A camera:</b> photos, selfies, bursts, and stopping the world to fly round it. Pictures go to your Photos.</li>
+    <li><b>Gyro aiming</b> if you like it, <b>60 or 120 frames a second</b>, buttons you can move and resize, and <b>game controllers</b>.</li>
+  </ul>
+  <div class="note"><p><b>Sorry about the bugs.</b> The iPhone version is new, so please expect bugs, and back up your saves. Found one? Please <a href="https://github.com/sithewok13-dev/Postal-2-iOS/issues">report it here</a>, not to Running With Scissors, and say what you were doing (game_log.txt from the app&#x27;s folder in Files helps).</p></div>
+  <h2>Thank you</h2>
+  <p>This port stands on the work of many people. Thank you to:</p>
+  <ul>
+    <li><b><a href="https://github.com/erdogan-k">erdogan-k</a></b>, who made this iOS port (<a href="https://github.com/erdogan-k/Postal-2-iOS">erdogan-k/Postal-2-iOS</a>): POSTAL 2 rebuilt natively for iPhone and iPad. Thank you!</li>
+    <li><b>Running With Scissors</b> (Vince Desi and the whole team), for making POSTAL 2.</li>
+    <li><b><a href="https://bevyengine.org">Bevy</a></b> and its contributors, with <a href="https://wgpu.rs">wgpu</a> and <a href="https://github.com/rust-windowing/winit">winit</a>, and <b>the Rust community</b>, whose crates (rodio, lewton, glam, rayon, mimalloc and more) the code uses.</li>
+    <li><b><a href="https://github.com/yonaskolb/XcodeGen">XcodeGen</a></b>, which makes the Xcode project.</li>
+  </ul>
+  <h2>More</h2>
+  <ul>
+    <li><a href="https://github.com/sithewok13-dev/Postal-2-iOS">Source code on GitHub</a></li>
+    <li><a href="https://github.com/sithewok13-dev/Postal-2-iOS/issues">Report a bug</a> (here, not to the upstream project)</li>
+  </ul>
+  <footer><p>Unofficial fan port, not affiliated with or endorsed by Running With Scissors. POSTAL 2 is a trademark of Running With Scissors. Game data is not included. Made by <a href="https://github.com/erdogan-k/Postal-2-iOS">erdogan-k</a>.</p></footer>
+</main>
+<script>
+  // #add-sidestore / #add-altstore: open that app's "add source" screen at once
+  (function () {
+    var id = { "#add-sidestore": "add-sidestore-button", "#add-altstore": "add-altstore-button" }[location.hash];
+    if (id) location.href = document.getElementById(id).href;
+  })();
+</script>
+</body>
+</html>
