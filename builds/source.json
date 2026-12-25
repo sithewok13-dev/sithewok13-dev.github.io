@@ -15,15 +15,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 131",
-     "date": "2026-12-24T20:50:19Z",
-     "size": 23570901,
+     "version": "build 133",
+     "date": "2026-12-24T23:19:33Z",
+     "size": 23572089,
      "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa"
     }
    ],
-   "version": "build 131",
-   "versionDate": "2026-12-24T20:50:19Z",
-   "size": 23570901,
+   "version": "build 133",
+   "versionDate": "2026-12-24T23:19:33Z",
+   "size": 23572089,
    "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa",
    "appPermissions": {}
   },
@@ -235,15 +235,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 19",
-     "date": "2026-12-24T21:37:10Z",
-     "size": 3385000,
+     "version": "build 20",
+     "date": "2026-12-24T23:06:33Z",
+     "size": 3387717,
      "downloadURL": "https://github.com/sithewok13-dev/Commander-Genius/releases/download/ios-latest/Keen-ios.ipa"
     }
    ],
-   "version": "build 19",
-   "versionDate": "2026-12-24T21:37:10Z",
-   "size": 3385000,
+   "version": "build 20",
+   "versionDate": "2026-12-24T23:06:33Z",
+   "size": 3387717,
    "downloadURL": "https://github.com/sithewok13-dev/Commander-Genius/releases/download/ios-latest/Keen-ios.ipa",
    "appPermissions": {}
   },
@@ -345,15 +345,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 54",
-     "date": "2026-12-24T21:32:07Z",
-     "size": 3996962,
+     "version": "build 55",
+     "date": "2026-12-24T23:09:43Z",
+     "size": 9213607,
      "downloadURL": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa"
     }
    ],
-   "version": "build 54",
-   "versionDate": "2026-12-24T21:32:07Z",
-   "size": 3996962,
+   "version": "build 55",
+   "versionDate": "2026-12-24T23:09:43Z",
+   "size": 9213607,
    "downloadURL": "https://github.com/sithewok13-dev/sote-ios/releases/download/ios-latest/SotE-iOS-0.9.6.ipa",
    "appPermissions": {}
   },
@@ -367,15 +367,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 2",
-     "date": "2026-12-24T19:41:08Z",
-     "size": 29534401,
+     "version": "build 4",
+     "date": "2026-12-24T23:01:37Z",
+     "size": 29534389,
      "downloadURL": "https://github.com/sithewok13-dev/UT2004/releases/download/ios-latest/UT2004.ipa"
     }
    ],
-   "version": "build 2",
-   "versionDate": "2026-12-24T19:41:08Z",
-   "size": 29534401,
+   "version": "build 4",
+   "versionDate": "2026-12-24T23:01:37Z",
+   "size": 29534389,
    "downloadURL": "https://github.com/sithewok13-dev/UT2004/releases/download/ios-latest/UT2004.ipa",
    "appPermissions": {}
   },
@@ -389,15 +389,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 16",
-     "date": "2026-11-09T17:28:09Z",
-     "size": 67214152,
+     "version": "build 20",
+     "date": "2026-12-25T01:44:42Z",
+     "size": 67220596,
      "downloadURL": "https://github.com/sithewok13-dev/vpinball/releases/download/ios-latest/VPinballX_BGFX-ios.ipa"
     }
    ],
-   "version": "build 16",
-   "versionDate": "2026-11-09T17:28:09Z",
-   "size": 67214152,
+   "version": "build 20",
+   "versionDate": "2026-12-25T01:44:42Z",
+   "size": 67220596,
    "downloadURL": "https://github.com/sithewok13-dev/vpinball/releases/download/ios-latest/VPinballX_BGFX-ios.ipa",
    "appPermissions": {}
   },
