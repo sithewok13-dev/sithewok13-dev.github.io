@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:40:49Z",
+ "updated": "2026-12-25T09:32:27Z",
  "apps": [
   {
    "id": "raze",
@@ -267,8 +267,8 @@
    "status": "ok",
    "build": 26,
    "date": "2026-11-09",
-   "built": "2026-11-09T17:41:17Z",
-   "size": 9895929,
+   "built": "2026-12-25T02:59:15Z",
+   "size": 10039420,
    "tag": "app",
    "download": "https://github.com/sithewok13-dev/sh2-ios-build/releases/download/app/SH2.ipa",
    "release": "https://github.com/sithewok13-dev/sh2-ios-build/releases/tag/app"
@@ -283,8 +283,8 @@
    "status": "ok",
    "build": 19,
    "date": "2026-12-14",
-   "built": "2026-12-14T05:16:20Z",
-   "size": 9346815,
+   "built": "2026-12-25T02:59:14Z",
+   "size": 9501068,
    "tag": "app",
    "download": "https://github.com/sithewok13-dev/sh3-ios-build/releases/download/app/SH3.ipa",
    "release": "https://github.com/sithewok13-dev/sh3-ios-build/releases/tag/app"
