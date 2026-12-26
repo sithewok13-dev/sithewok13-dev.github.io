@@ -782,7 +782,56 @@
     "POSTAL 2 sideload",
     "POSTAL 2 Bevy"
    ],
-   "screenshots": [],
+   "screenshots": [
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/01-paradise-street.jpg",
+     "alt": "A street in Paradise at sunset: people in Santa hats run past a parked car as the Dude holds his pistol."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/02-corner-store.jpg",
+     "alt": "Inside a corner store: customers wait at the caged counter, shelves of snacks behind them."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/04-paradise-mall.jpg",
+     "alt": "The Paradise Mall atrium, with fountains, palm trees and a bookstore."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/03-rws-offices.jpg",
+     "alt": "Outside the RWS offices, a police car parked by the gate."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/05-library.jpg",
+     "alt": "The library: a man talks to the librarian at her desk."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/06-dudes-trailer.jpg",
+     "alt": "The Dude's trailer and shed, where his week starts."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/07-rws-arcade.jpg",
+     "alt": "Inside the RWS offices: a man plays an arcade machine in the stock room."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/08-suburbs-street.jpg",
+     "alt": "A woman on a Paradise street, the Dude holding a machine gun."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/09-police-station.jpg",
+     "alt": "The lobby of the Paradise police station."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/10-junkyard.jpg",
+     "alt": "The junkyard, among wrecked trailers and cactus."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/11-house-interior.jpg",
+     "alt": "Inside a wooden house, bookshelves and a rug."
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/Postal-2-iOS/refs/heads/claude/relaxed-ride-h5e19v/docs/screenshots/12-parcel-center.jpg",
+     "alt": "The parcel center's stock room, a worker between the shelves."
+    }
+   ],
    "install_lead": "Easiest, in SideStore or AltStore (Classic): add the source, then install the app from it. Updates come the same way. Open Postal 2 once, then copy the System, Maps, Textures, Sounds, StaticMeshes, Animations, Music and KarmaData folders from your POSTAL 2 for PC into Files > On My iPhone > Postal 2 > Postal2, and open it again.",
    "buttons": [
     {
