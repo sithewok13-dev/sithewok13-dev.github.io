@@ -37,15 +37,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 175",
-     "date": "2026-12-26T16:02:28Z",
-     "size": 8360729,
+     "version": "build 200",
+     "date": "2026-12-29T19:25:56Z",
+     "size": 8360829,
      "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 175",
-   "versionDate": "2026-12-26T16:02:28Z",
-   "size": 8360729,
+   "version": "build 200",
+   "versionDate": "2026-12-29T19:25:56Z",
+   "size": 8360829,
    "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa",
    "appPermissions": {}
   },
@@ -59,15 +59,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 175",
-     "date": "2026-12-26T16:02:28Z",
-     "size": 6147615,
+     "version": "build 200",
+     "date": "2026-12-29T19:25:56Z",
+     "size": 6147719,
      "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 175",
-   "versionDate": "2026-12-26T16:02:28Z",
-   "size": 6147615,
+   "version": "build 200",
+   "versionDate": "2026-12-29T19:25:56Z",
+   "size": 6147719,
    "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa",
    "appPermissions": {}
   },
