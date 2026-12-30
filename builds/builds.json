@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:35:37Z",
+ "updated": "2026-12-30T01:35:06Z",
  "apps": [
   {
    "id": "raze",
@@ -9,10 +9,10 @@
    "bundle": "io.github.sithewok13.raze",
    "private": false,
    "status": "ok",
-   "build": 133,
-   "date": "2026-12-24",
-   "built": "2026-12-24T23:19:33Z",
-   "size": 23572089,
+   "build": 142,
+   "date": "2026-12-29",
+   "built": "2026-12-29T22:12:40Z",
+   "size": 23585113,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa",
    "release": "https://github.com/sithewok13-dev/Raze-iOS-/releases/tag/ios-latest"
@@ -105,10 +105,10 @@
    "bundle": "com.sithewok.xash3d",
    "private": false,
    "status": "ok",
-   "build": 116,
-   "date": "2026-12-26",
-   "built": "2026-12-26T16:59:38Z",
-   "size": 16007078,
+   "build": 121,
+   "date": "2026-12-29",
+   "built": "2026-12-29T21:50:37Z",
+   "size": 16015541,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "release": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/tag/ios-latest"

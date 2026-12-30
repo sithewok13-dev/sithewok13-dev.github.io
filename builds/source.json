@@ -15,15 +15,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 133",
-     "date": "2026-12-24T23:19:33Z",
-     "size": 23572089,
+     "version": "build 142",
+     "date": "2026-12-29T22:12:40Z",
+     "size": 23585113,
      "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa"
     }
    ],
-   "version": "build 133",
-   "versionDate": "2026-12-24T23:19:33Z",
-   "size": 23572089,
+   "version": "build 142",
+   "versionDate": "2026-12-29T22:12:40Z",
+   "size": 23585113,
    "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa",
    "appPermissions": {}
   },
@@ -147,15 +147,15 @@
    "tintColor": "8e3aa8",
    "versions": [
     {
-     "version": "build 116",
-     "date": "2026-12-26T16:59:38Z",
-     "size": 16007078,
+     "version": "build 121",
+     "date": "2026-12-29T21:50:37Z",
+     "size": 16015541,
      "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa"
     }
    ],
-   "version": "build 116",
-   "versionDate": "2026-12-26T16:59:38Z",
-   "size": 16007078,
+   "version": "build 121",
+   "versionDate": "2026-12-29T21:50:37Z",
+   "size": 16015541,
    "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
    "appPermissions": {}
   },
