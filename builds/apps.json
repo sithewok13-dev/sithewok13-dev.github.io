@@ -1,6 +1,7 @@
 {
   "_note": "The apps on the builds page and in its Feather source. tags: tried in order; \"*\" = the newest release. asset: a regular expression for the IPA's file name. private: the repo is private (no Feather source entry; the download works only signed in to GitHub).",
   "apps": [
+    {"id": "rage", "name": "Serenity Now", "about": "RAGE (2011)", "description": "Plays RAGE (2011) from your own copy of the game for Windows. A new engine, an early alpha. No game files included.", "repo": "sithewok13-dev/serenity-now", "tags": ["ios-latest", "*"], "asset": "\\.ipa$", "bundle": "com.chihuahua2.rage"},
     { "id": "raze", "name": "Raze", "about": "Duke Nukem 3D, Blood, Redneck Rampage, Shadow Warrior, PowerSlave", "repo": "sithewok13-dev/Raze-iOS-", "tags": ["ios-latest"], "asset": "^Raze\\.ipa$", "bundle": "io.github.sithewok13.raze" },
     { "id": "jk", "name": "Jedi Knight", "about": "Dark Forces II (OpenJKDF2)", "repo": "sithewok13-dev/OpenJKDF2-iOS", "tags": ["ios-latest"], "asset": "^OpenJKDF2-iOS-unsigned\\.ipa$", "bundle": "org.openjkdf2.openjkdf2" },
     { "id": "mots", "name": "Mysteries of the Sith", "about": "OpenMoTS", "repo": "sithewok13-dev/OpenJKDF2-iOS", "tags": ["ios-latest"], "asset": "^OpenJKDF2-MotS-iOS-unsigned\\.ipa$", "bundle": "org.openjkdf2.openjkdf2.mots" },

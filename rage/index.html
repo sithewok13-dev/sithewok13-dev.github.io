@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- Made by tools/make_game_pages.py from games.json: edit those, not this file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAGE (2011) on iPhone and iPad: Serenity Now for iOS (unofficial)</title>
+<meta name="description" content="Play RAGE (2011) on iPhone and iPad with touch controls: Serenity Now is an unofficial port with a new engine. Bring your own copy of the game.">
+<meta name="keywords" content="RAGE iPhone, RAGE iOS, RAGE 2011 iPhone, RAGE id Software iOS, id Tech 5 iOS, Serenity Now RAGE">
+<link rel="canonical" href="https://sithewok13-dev.github.io/rage/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sithewok's Game Ports">
+<meta property="og:title" content="RAGE (2011) for iPhone and iPad">
+<meta property="og:description" content="Play RAGE (2011) on iPhone and iPad with touch controls: Serenity Now is an unofficial port with a new engine. Bring your own copy of the game.">
+<meta property="og:url" content="https://sithewok13-dev.github.io/rage/">
+<meta property="og:image" content="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/2-wasteland.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAGE (2011) for iPhone and iPad">
+<meta name="twitter:description" content="Play RAGE (2011) on iPhone and iPad with touch controls: Serenity Now is an unofficial port with a new engine. Bring your own copy of the game.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/2-wasteland.jpg">
+<link rel="icon" href="https://sithewok13-dev.github.io/builds/icons/rage.png">
+<link rel="apple-touch-icon" href="https://sithewok13-dev.github.io/builds/icons/rage.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RAGE (2011) for iPhone and iPad", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Play RAGE (2011) on iPhone and iPad with touch controls: Serenity Now is an unofficial port with a new engine. Bring your own copy of the game.", "url": "https://sithewok13-dev.github.io/rage/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "screenshot": ["https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/2-wasteland.jpg", "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/1-wellspring.jpg", "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/3-dead-city-mutants.jpg", "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/4-dead-city-giant.jpg"]}</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f5f66; --accent: #8e3aa8; --on-accent: #ffffff; --line: #d9d9de; --code: #f2f2f5; --card: #f6f6f8; --note: #fff6dc; --note-line: #e8d38f; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  }
+  :root[data-theme="dark"] { --bg: #141416; --fg: #f2f2f5; --muted: #a8a8b0; --accent: #c77ddf; --on-accent: #141416; --line: #34343a; --code: #232327; --card: #1d1d21; --note: #2c2617; --note-line: #5c4d22; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  nav { font-size: 0.9em; margin-bottom: 12px; }
+  h1 { font-size: 1.6em; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.15em; margin: 28px 0 8px; }
+  .lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  .hero { width: 100%; height: auto; border-radius: 12px; display: block; margin: 16px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  .button { display: inline-block; padding: 12px 18px; border-radius: 12px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; }
+  .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  code { background: var(--code); border-radius: 6px; padding: 2px 5px; font-size: 0.85em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 4px; }
+  li, p { overflow-wrap: break-word; }
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 12px 14px; margin: 20px 0; }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 6px; }
+  .shots { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 16px 0; }
+  @media (min-width: 700px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .shots figcaption { color: var(--muted); font-size: 0.8em; margin-top: 3px; }
+  .small { color: var(--muted); font-size: 0.85em; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85em; }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="https://sithewok13-dev.github.io/">Sithewok's Game Ports</a></nav>
+  <h1>RAGE (2011) for iPhone and iPad</h1>
+  <p class="lead">The 2011 shooter on iPhone and iPad, with touch controls. Serenity Now is a new engine, written from scratch, that plays the files of your own copy. This is an early alpha.</p>
+  <img class="hero" src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/2-wasteland.jpg" alt="A buggy on a dirt road in the wasteland, with the ruined city ahead">
+  <p><b>You need your own copy of RAGE for Windows, for example from Steam (not RAGE 2). No game files are included.</b></p>
+  <h2>Install</h2>
+  <p>Easiest, in SideStore or AltStore (Classic): add the source, then install Serenity Now from it. Updates come the same way. The source lists my other ports too.</p>
+  <div class="buttons">
+    <a class="button" id="add-sidestore-button" href="sidestore://source?url=https%3A%2F%2Fsithewok13-dev.github.io%2Fbuilds%2Fsource.json">Add to SideStore</a>
+    <a class="button" id="add-altstore-button" href="altstore://source?url=https%3A%2F%2Fsithewok13-dev.github.io%2Fbuilds%2Fsource.json">Add to AltStore</a>
+  </div>
+  <p class="small">These buttons only work once SideStore or AltStore is on your phone. If a button does nothing, add the source by hand (in the app's Sources, tap +) with this address:<br><code>https://sithewok13-dev.github.io/builds/source.json</code></p>
+  <p>Or download the .ipa from the releases page and install it with any sideloading tool (Feather, Sideloadly, a signing service):</p>
+  <div class="buttons">
+    <a class="button secondary" href="https://github.com/sithewok13-dev/serenity-now/releases">Releases (download the .ipa)</a>
+    <a class="button secondary" href="https://github.com/sithewok13-dev/serenity-now/blob/main/docs/release-notes.md">Release notes</a>
+  </div>
+  <h2>Cool features</h2>
+  <ul>
+    <li><b>The whole story,</b> from the first drive to the credits, on every difficulty.</li>
+    <li><b>Side content:</b> side jobs, races, the garage, Mutant Bash TV, and the card, dice, knife and banjo games.</li>
+    <li><b>Touch or controller,</b> automatic saving in three slots, and a &quot;Stuck?&quot; button if you can&#x27;t get any further.</li>
+    <li><b>All 44 single-player achievements.</b></li>
+    <li><b>No multiplayer,</b> and the add-on The Scorchers hasn&#x27;t been tried.</li>
+  </ul>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/1-wellspring.jpg" alt="The square of Wellspring" loading="lazy"><figcaption>The square of Wellspring</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/3-dead-city-mutants.jpg" alt="Three mutants attacking in Dead City" loading="lazy"><figcaption>Three mutants attacking in Dead City</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/4-dead-city-giant.jpg" alt="A giant mutant between the ruins of Dead City" loading="lazy"><figcaption>A giant mutant between the ruins of Dead City</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/5-mutant-bash-tv.jpg" alt="Mutants in the arena of Mutant Bash TV" loading="lazy"><figcaption>Mutants in the arena of Mutant Bash TV</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/6-car-fight.jpg" alt="Two buggies crashing into each other on a highway" loading="lazy"><figcaption>Two buggies crashing into each other on a highway</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/7-race.jpg" alt="Three buggies in a race" loading="lazy"><figcaption>Three buggies in a race</figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/8-subway-town.jpg" alt="The entrance to Subway Town" loading="lazy"><figcaption>The entrance to Subway Town</figcaption></figure>
+  </div>
+  <p class="small">All from the engine running on a computer, with the game&#x27;s own files, not from an iPhone, so without the touch buttons.</p>
+  <div class="note"><p>This is more of an alpha than a beta, tested on one real iPhone and otherwise by programs that play it. Expect bugs.</p><p>Tell me what doesn&#x27;t work or feels off: <a href="https://github.com/sithewok13-dev/serenity-now/issues">open an issue</a>. &quot;The buggy feels too floaty&quot; is just as useful as a crash report.</p></div>
+  <h2>Thank you</h2>
+  <ul>
+    <li><b>id Software</b>, who made RAGE. All credit for the game goes to them.</li>
+  </ul>
+  <h2>More</h2>
+  <ul>
+    <li><a href="https://github.com/sithewok13-dev/serenity-now">Source code on GitHub</a></li>
+    <li><a href="https://github.com/sithewok13-dev/serenity-now/issues">Report a bug</a> (here, not to the upstream project)</li>
+  </ul>
+  <footer><p>Unofficial fan port, not affiliated with or endorsed by id Software, Bethesda or Microsoft. RAGE is a trademark of its owner.</p></footer>
+</main>
+<script>
+  // #add-sidestore / #add-altstore: open that app's "add source" screen at once
+  (function () {
+    var id = { "#add-sidestore": "add-sidestore-button", "#add-altstore": "add-altstore-button" }[location.hash];
+    if (id) location.href = document.getElementById(id).href;
+  })();
+</script>
+</body>
+</html>

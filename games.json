@@ -2,6 +2,86 @@
  "_note": "One landing page per game: tools/make_game_pages.py writes <slug>/index.html from this.",
  "games": [
   {
+   "slug": "rage",
+   "repo": "sithewok13-dev/serenity-now",
+   "title": "RAGE (2011) for iPhone and iPad",
+   "page_title": "RAGE (2011) on iPhone and iPad: Serenity Now for iOS (unofficial)",
+   "description": "Play RAGE (2011) on iPhone and iPad with touch controls: Serenity Now is an unofficial port with a new engine. Bring your own copy of the game.",
+   "lead": "The 2011 shooter on iPhone and iPad, with touch controls. Serenity Now is a new engine, written from scratch, that plays the files of your own copy. This is an early alpha.",
+   "need": "You need your own copy of RAGE for Windows, for example from Steam (not RAGE 2). No game files are included.",
+   "source": "https://sithewok13-dev.github.io/builds/source.json",
+   "install_lead": "Easiest, in SideStore or AltStore (Classic): add the source, then install Serenity Now from it. Updates come the same way. The source lists my other ports too.",
+   "icon": "https://sithewok13-dev.github.io/builds/icons/rage.png",
+   "keywords": [
+    "RAGE iPhone",
+    "RAGE iOS",
+    "RAGE 2011 iPhone",
+    "RAGE id Software iOS",
+    "id Tech 5 iOS",
+    "Serenity Now RAGE"
+   ],
+   "screenshots": [
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/2-wasteland.jpg",
+     "alt": "A buggy on a dirt road in the wasteland, with the ruined city ahead"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/1-wellspring.jpg",
+     "alt": "The square of Wellspring"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/3-dead-city-mutants.jpg",
+     "alt": "Three mutants attacking in Dead City"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/4-dead-city-giant.jpg",
+     "alt": "A giant mutant between the ruins of Dead City"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/5-mutant-bash-tv.jpg",
+     "alt": "Mutants in the arena of Mutant Bash TV"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/6-car-fight.jpg",
+     "alt": "Two buggies crashing into each other on a highway"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/7-race.jpg",
+     "alt": "Three buggies in a race"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sithewok13-dev/serenity-now/main/docs/screenshots/8-subway-town.jpg",
+     "alt": "The entrance to Subway Town"
+    }
+   ],
+   "shots_note": "All from the engine running on a computer, with the game's own files, not from an iPhone, so without the touch buttons.",
+   "features": [
+    "**The whole story,** from the first drive to the credits, on every difficulty.",
+    "**Side content:** side jobs, races, the garage, Mutant Bash TV, and the card, dice, knife and banjo games.",
+    "**Touch or controller,** automatic saving in three slots, and a \"Stuck?\" button if you can't get any further.",
+    "**All 44 single-player achievements.**",
+    "**No multiplayer,** and the add-on The Scorchers hasn't been tried."
+   ],
+   "sorry": [
+    "This is more of an alpha than a beta, tested on one real iPhone and otherwise by programs that play it. Expect bugs.",
+    "Tell me what doesn't work or feels off: [open an issue](https://github.com/sithewok13-dev/serenity-now/issues). \"The buggy feels too floaty\" is just as useful as a crash report."
+   ],
+   "thanks": [
+    "**id Software**, who made RAGE. All credit for the game goes to them."
+   ],
+   "buttons": [
+    {
+     "text": "Releases (download the .ipa)",
+     "url": "https://github.com/sithewok13-dev/serenity-now/releases"
+    },
+    {
+     "text": "Release notes",
+     "url": "https://github.com/sithewok13-dev/serenity-now/blob/main/docs/release-notes.md"
+    }
+   ],
+   "footer": "Unofficial fan port, not affiliated with or endorsed by id Software, Bethesda or Microsoft. RAGE is a trademark of its owner."
+  },
+  {
    "slug": "raze",
    "repo": "sithewok13-dev/Raze-iOS-",
    "title": "Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and PowerSlave for iPhone",
