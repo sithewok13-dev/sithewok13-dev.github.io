@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-30T01:35:06Z",
+ "updated": "2026-12-31T20:47:32Z",
  "apps": [
+  {
+   "id": "rage",
+   "name": "Serenity Now",
+   "about": "RAGE (2011)",
+   "repo": "sithewok13-dev/serenity-now",
+   "bundle": "com.chihuahua2.rage",
+   "private": false,
+   "description": "Plays RAGE (2011) from your own copy of the game for Windows. A new engine, an early alpha. No game files included.",
+   "status": "ok",
+   "build": null,
+   "date": "2026-12-31",
+   "built": "2026-12-31T20:35:46Z",
+   "size": 4808305,
+   "tag": "v0.1-alpha",
+   "download": "https://github.com/sithewok13-dev/serenity-now/releases/download/v0.1-alpha/Rage-unsigned.7.ipa",
+   "release": "https://github.com/sithewok13-dev/serenity-now/releases/tag/v0.1-alpha"
+  },
   {
    "id": "raze",
    "name": "Raze",
