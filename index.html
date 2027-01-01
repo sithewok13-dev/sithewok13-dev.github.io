@@ -327,6 +327,26 @@ function card(g) {
     status.replaceChildren(el("p", { className: "sub", textContent: "Build the app yourself, for free, from your own copy of the game: GitHub makes it in your own private copy of the builder." }));
     buttons.append(button("Build your own", g.guide), button("About it", g.page, true));
     platforms.remove();
+    // A builder has no releases: its date is its newest commit, when the
+    // builder itself last changed. Kept like the releases; nothing if GitHub
+    // doesn't answer.
+    const key = "builder:" + g.repo;
+    const show = iso => { if (iso) status.append(el("p", { className: "sub", textContent: "Builder updated " + niceDate(iso) })); };
+    let was = null;
+    try { was = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+    if (was && typeof was.at === "number" && typeof was.date === "string" && Date.now() - was.at < KEEP_MINUTES * 60000) {
+      show(was.date);
+      return c;
+    }
+    fetch("https://api.github.com/repos/" + g.repo + "/commits?per_page=1")
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(list => {
+        const d = list && list[0] && list[0].commit && list[0].commit.committer && list[0].commit.committer.date;
+        if (typeof d !== "string") throw new Error("no date");
+        try { localStorage.setItem(key, JSON.stringify({ at: Date.now(), date: d })); } catch (e) {}
+        show(d);
+      })
+      .catch(() => { if (was && typeof was.date === "string") show(was.date); });
     return c;
   }
 
