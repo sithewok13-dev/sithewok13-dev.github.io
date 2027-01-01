@@ -190,7 +190,8 @@ const GAMES = [
     "builder": true,
     "page": "https://sithewok13-dev.github.io/silent-hill-2/",
     "image": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-2-builder/main/docs/screenshots/restroom-mirror-james.jpg",
-    "guide": "https://github.com/sithewok13-dev/silent-hill-2-builder"
+    "guide": "https://github.com/sithewok13-dev/silent-hill-2-builder",
+    "port": "sithewok13-dev/sh2-nx@ios"
   },
   {
     "repo": "sithewok13-dev/silent-hill-3-builder",
@@ -199,7 +200,8 @@ const GAMES = [
     "builder": true,
     "page": "https://sithewok13-dev.github.io/silent-hill-3/",
     "image": "https://raw.githubusercontent.com/sithewok13-dev/silent-hill-3-builder/main/docs/screenshots/park-entrance-heather-robbie.jpg",
-    "guide": "https://github.com/sithewok13-dev/silent-hill-3-builder"
+    "guide": "https://github.com/sithewok13-dev/silent-hill-3-builder",
+    "port": "sithewok13-dev/sh3-nx@ios"
   },
   {
     "repo": "sithewok13-dev/UT2004",
@@ -327,22 +329,32 @@ function card(g) {
     status.replaceChildren(el("p", { className: "sub", textContent: "Build the app yourself, for free, from your own copy of the game: GitHub makes it in your own private copy of the builder." }));
     buttons.append(button("Build your own", g.guide), button("About it", g.page, true));
     platforms.remove();
-    // A builder has no releases: its date is its newest commit, when the
-    // builder itself last changed. Kept like the releases; nothing if GitHub
-    // doesn't answer.
-    const key = "builder:" + g.repo;
-    const show = iso => { if (iso) status.append(el("p", { className: "sub", textContent: "Builder updated " + niceDate(iso) })); };
+    // A builder has no releases: its date is the newest commit of the builder
+    // or of the game's code it builds from. Kept like the releases; nothing
+    // if GitHub doesn't answer.
+    const key = "builder2:" + g.repo;
+    const show = iso => { if (iso) status.append(el("p", { className: "sub", textContent: "Updated " + niceDate(iso) })); };
     let was = null;
     try { was = JSON.parse(localStorage.getItem(key)); } catch (e) {}
     if (was && typeof was.at === "number" && typeof was.date === "string" && Date.now() - was.at < KEEP_MINUTES * 60000) {
       show(was.date);
       return c;
     }
-    fetch("https://api.github.com/repos/" + g.repo + "/commits?per_page=1")
-      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(list => {
-        const d = list && list[0] && list[0].commit && list[0].commit.committer && list[0].commit.committer.date;
-        if (typeof d !== "string") throw new Error("no date");
+    // The builder fetches the game's code (g.port, "owner/repo@branch") as
+    // it builds, so a change there updates what people build too.
+    const newest = (repo, ref) =>
+      fetch("https://api.github.com/repos/" + repo + "/commits?per_page=1" + (ref ? "&sha=" + encodeURIComponent(ref) : ""))
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(list => {
+          const d = list && list[0] && list[0].commit && list[0].commit.committer && list[0].commit.committer.date;
+          if (typeof d !== "string") throw new Error("no date");
+          return d;
+        });
+    const asks = [newest(g.repo)];
+    if (g.port) { const [repo, ref] = g.port.split("@"); asks.push(newest(repo, ref).catch(() => "")); }
+    Promise.all(asks)
+      .then(ds => {
+        const d = ds.filter(Boolean).sort().pop();
         try { localStorage.setItem(key, JSON.stringify({ at: Date.now(), date: d })); } catch (e) {}
         show(d);
       })
