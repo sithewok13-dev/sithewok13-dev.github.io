@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:13:09Z",
+ "updated": "2027-01-02T14:33:32Z",
  "apps": [
   {
    "id": "rage",
@@ -138,10 +138,10 @@
    "bundle": "io.github.sithewok13.serioussam.fe",
    "private": false,
    "status": "ok",
-   "build": 46,
-   "date": "2026-12-26",
-   "built": "2026-12-26T01:50:53Z",
-   "size": 8141289,
+   "build": 47,
+   "date": "2027-01-02",
+   "built": "2027-01-02T07:20:06Z",
+   "size": 8144730,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussam-ios.ipa",
    "release": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/tag/ios-latest"
@@ -154,10 +154,10 @@
    "bundle": "io.github.sithewok13.serioussam.se",
    "private": false,
    "status": "ok",
-   "build": 46,
-   "date": "2026-12-26",
-   "built": "2026-12-26T01:50:53Z",
-   "size": 8405305,
+   "build": 47,
+   "date": "2027-01-02",
+   "built": "2027-01-02T07:19:55Z",
+   "size": 8411017,
    "tag": "ios-latest",
    "download": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussamse-ios.ipa",
    "release": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/tag/ios-latest"
